@@ -27,6 +27,21 @@ The cover (`transcription/cover.txt`), the title page (p. 1), its back with the 
 imprint (p. 2), the publisher's advertisements (pp. 111–112) and the price (p. 114) were read at
 the image (29 November 2026).
 
+## PDFs and plain text
+
+Typeset versions are attached to the release
+[`ziemas-pasakas-2-lesung`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/ziemas-pasakas-2-lesung)
+and on the Internet Archive (29 November 2026):
+<https://archive.org/details/skalbe-1913-ziemas-pasakas-edition>. A reading version (the text in
+paragraphs, line-end hyphens resolved, each tale on a new page under its title, the publisher's
+advertisements line by line, a table of contents) and a diplomatic version (the cover and every
+printed page line by line, with the printed contents), each in roman type and in Fraktur, as
+PDF/A, and both as plain text. In the Fraktur PDFs the stroked letters are drawn over their base
+letter, so their text layer holds the base letter (`ſ` for `ꞩ`).
+
+The repository as it stood at this release is archived on Zenodo, citable as
+[doi:10.5281/zenodo.24650112](https://doi.org/10.5281/zenodo.24650112).
+
 ## Notes on the print
 
 - Each tale opens with an ornamental band and a **decorated initial** three or four lines high.
