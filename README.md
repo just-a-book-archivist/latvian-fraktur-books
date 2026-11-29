@@ -3,13 +3,13 @@
 *Latviski:* šeit ir vecu latviešu grāmatu diplomātiskas transkripcijas. Teksts ir atveidots
 tieši tā, kā tas iespiests fraktūrā, vecajā rakstībā; tas nav pielāgots mūsdienu rakstībai.
 Katrs vārds ir salīdzināts ar skenējumu. Grāmatām „Latvju dainu izlase“, „Kā es braucu
-Ziemeļmeitas lūkoties“, „Pazemīgas dvēseles“, „Sapņi un teikas“, „Lielais Kristaps“ un
+Ziemeļmeitas lūkoties“, „Pazemīgas dvēseles“, „Sapņi un teikas“, „Ziemas pasakas“, „Lielais Kristaps“ un
 „Sprīdītis“ ir pārbaudītas arī pieturzīmes
 un rindas; pārējām
 grāmatām tas vēl tiks darīts. Salikti izdevumi (PDF) ir sadaļā „Releases“.
 
 This repository holds transcriptions of Latvian books printed in Fraktur, in the orthographies
-before the reform of the 1920s: the Skalbe volumes of 1911–1912, Anna Brigadere's play
+before the reform of the 1920s: the Skalbe volumes of 1911–1913, Anna Brigadere's play
 *Sprīdītis* of 1904, and a book of 1850 in the older spelling before the 1870s. Each page was read anew with OCR from the scans and corrected by
 hand against them. The text is **diplomatic**: it keeps the page as printed — line breaks, long
 `ſ`, the stroked letters of the old orthography, accents — and is not normalised toward modern
@@ -25,6 +25,7 @@ Latvian.
 | [`1850-hugenberger-leelajs-kristaps`](1850-hugenberger-leelajs-kristaps/) | Kārlis Hūgenbergers, *Leelajs Kristaps jeb Kristus-nessejs*. Jelgava: J. W. Steffenhagen un dehls, 1850. The legend of St Christopher, verse. Older orthography, see its README. | complete: both proofreadings, the cover and the title page; PDFs in the release [`kristaps-2-lesung`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/kristaps-2-lesung) |
 | [`1904-brigadere-spriditis`](1904-brigadere-spriditis/) | Anna Brigadere, *Sprīdītis*. Rīga: G. Schönfeldt, 1904. Fairy-tale play in seven tableaux. | complete: both proofreadings, the cover and the title page; PDFs in the release [`spriditis-2-lesung`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/spriditis-2-lesung) |
 | [`1912-skalbe-sapni-un-teikas`](1912-skalbe-sapni-un-teikas/) | Kārlis Skalbe, *Sapņi un teikas. Dzejoļi*. Pēterburga: A. Gulbis, [1912]. Poems. | complete: both proofreadings and the cover; PDFs in the release [`sapni-2-lesung`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/sapni-2-lesung) |
+| [`1913-skalbe-ziemas-pasakas`](1913-skalbe-ziemas-pasakas/) | Kārlis Skalbe, *Ziemas pasakas* (*Seemas Paſakas*). Pēterburga: A. Gulbis, [1913]. Nine fairy tales, prose. | second proofreading complete (punctuation and lines), with the cover, title page and the publisher's advertisements |
 
 Each folder has a `README.md` with the book's details, its source scans and what is still to be
 done.
@@ -45,7 +46,7 @@ done.
 4. **Second proofreading:** every printed line is shown as an image above its transcription and
    checked for what a word-by-word check does not see: punctuation, hyphens, line breaks,
    paragraph indents, lost or doubled lines. Done for *Pazemīgas dvēseles*; the other books follow.
-5. **Still to come:** a cross-check between the four Skalbe volumes, and typeset editions in
+5. **Still to come:** a cross-check between the Skalbe volumes, and typeset editions in
    the old orthography, in the standard of 1922 and in today's spelling.
 
 What a transcription changes and keeps is set out in
