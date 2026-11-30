@@ -3,14 +3,13 @@
 *Latviski:* šeit ir vecu latviešu grāmatu diplomātiskas transkripcijas. Teksts ir atveidots
 tieši tā, kā tas iespiests fraktūrā, vecajā rakstībā; tas nav pielāgots mūsdienu rakstībai.
 Katrs vārds ir salīdzināts ar skenējumu. Grāmatām „Latvju dainu izlase“, „Kā es braucu
-Ziemeļmeitas lūkoties“, „Pazemīgas dvēseles“, „Sapņi un teikas“, „Ziemas pasakas“, „Lielais Kristaps“ un
-„Sprīdītis“ ir pārbaudītas arī pieturzīmes
+Ziemeļmeitas lūkoties“, „Pazemīgas dvēseles“, „Sapņi un teikas“, „Ziemas pasakas“, „Lielais Kristaps“, „Sprīdītis“ un „Fašisms“ ir pārbaudītas arī pieturzīmes
 un rindas; pārējām
 grāmatām tas vēl tiks darīts. Salikti izdevumi (PDF) ir sadaļā „Releases“.
 
 This repository holds transcriptions of Latvian books printed in Fraktur, in the orthographies
 before the reform of the 1920s: the Skalbe volumes of 1911–1913, Anna Brigadere's play
-*Sprīdītis* of 1904, and a book of 1850 in the older spelling before the 1870s. Each page was read anew with OCR from the scans and corrected by
+*Sprīdītis* of 1904, a pamphlet of 1930 that still keeps the old spelling, and a book of 1850 in the older spelling before the 1870s. Each page was read anew with OCR from the scans and corrected by
 hand against them. The text is **diplomatic**: it keeps the page as printed — line breaks, long
 `ſ`, the stroked letters of the old orthography, accents — and is not normalised toward modern
 Latvian.
@@ -25,6 +24,7 @@ Latvian.
 | [`1850-hugenberger-leelajs-kristaps`](1850-hugenberger-leelajs-kristaps/) | Kārlis Hūgenbergers, *Leelajs Kristaps jeb Kristus-nessejs*. Jelgava: J. W. Steffenhagen un dehls, 1850. The legend of St Christopher, verse. Older orthography, see its README. | complete: both proofreadings, the cover and the title page; PDFs in the release [`kristaps-2-lesung`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/kristaps-2-lesung) |
 | [`1904-brigadere-spriditis`](1904-brigadere-spriditis/) | Anna Brigadere, *Sprīdītis*. Rīga: G. Schönfeldt, 1904. Fairy-tale play in seven tableaux. | complete: both proofreadings, the cover and the title page; PDFs in the release [`spriditis-2-lesung`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/spriditis-2-lesung) |
 | [`1912-skalbe-sapni-un-teikas`](1912-skalbe-sapni-un-teikas/) | Kārlis Skalbe, *Sapņi un teikas. Dzejoļi*. Pēterburga: A. Gulbis, [1912]. Poems. | complete: both proofreadings and the cover; PDFs in the release [`sapni-2-lesung`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/sapni-2-lesung) |
+| [`1930-viksne-fasisms`](1930-viksne-fasisms/) | Pauls Vīksne, *Fašisms un Latvijas armijas kareivju uzdevumi* (*Faꞩchiꞩms un Latwijas armijas kareiwju uſdewumi*). „Spartaks“, 1930. Pamphlet; a badly printed book, see its README. | both proofreadings, the cover and the title page |
 | [`1913-skalbe-ziemas-pasakas`](1913-skalbe-ziemas-pasakas/) | Kārlis Skalbe, *Ziemas pasakas* (*Seemas Paſakas*). Pēterburga: A. Gulbis, [1913]. Nine fairy tales, prose. | complete: both proofreadings, the cover, the title page and the publisher's advertisements; PDFs in the release [`ziemas-pasakas-2-lesung`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/ziemas-pasakas-2-lesung) |
 
 Each folder has a `README.md` with the book's details, its source scans and what is still to be
@@ -33,7 +33,7 @@ done.
 ## How the texts are made
 
 1. **Scans** from the Internet Archive (University of Toronto copies) and from the National
-   Library of Latvia (the 1850 book, *Sprīdītis*, and three pages of *Pazemīgas dvēseles*). `pages.tsv` in each book folder says which image
+   Library of Latvia (the 1850 book, *Sprīdītis*, *Ziemas pasakas*, the pamphlet of 1930, and three pages of *Pazemīgas dvēseles*). `pages.tsv` in each book folder says which image
    is which printed page, so every line can be checked against the print.
 2. **OCR** with Tesseract and the Fraktur model `frak2021`, with every dictionary switched off,
    so that nothing is "corrected" toward German or modern Latvian. The result is only a draft:
@@ -59,7 +59,7 @@ What a transcription changes and keeps is set out in
 | `<book>/transcription/pNNN.txt` | **The text.** One file per printed page, lines as printed. Blank pages are empty files. |
 | `<book>/transcription/anmerkungen.tsv` | Notes on single places: printer's signatures, ornaments, stamps, damaged type, doubtful letters and how they were decided. Columns and kinds are in English, the notes themselves in German (see below). |
 | `<book>/pages.tsv` | Printed page → image of the source scan. |
-| `lexicon/forms.tsv` | Every word form confirmed in the Skalbe volumes and in *Sprīdītis* (same orthography), with volume and count, as printed. |
+| `lexicon/forms.tsv` | Every word form confirmed in the Skalbe volumes, in *Sprīdītis* and in the pamphlet of 1930 (same orthography), with volume and count, as printed. |
 | `lexicon/forms-1850.tsv` | The same for the book of 1850 ([`1850-hugenberger-leelajs-kristaps`](1850-hugenberger-leelajs-kristaps/)), kept apart because its spelling differs (`ſemme`, `kuꞧꞧa` against later `ſeme`, `kuꞧa`). |
 | `EDITORIAL_GUIDELINES.md` | The rules of the transcription. |
 
@@ -104,7 +104,7 @@ Junicode.
 ## Licence
 
 The books are in the public domain (Kārlis Skalbe died in 1945, Anna Brigadere in 1933,
-Kārlis Hūgenbergers in 1860). The transcriptions, notes,
+Pauls Vīksne in 1938, Kārlis Hūgenbergers in 1860). The transcriptions, notes,
 guidelines and the lexicon are published under
 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), see `LICENSE`. How to cite:
 `CITATION.cff`, or "Cite this repository" on GitHub.
