@@ -42,6 +42,20 @@ likely to remain. If you find one, please report page, line and what the scan sh
 The cover (`transcription/cover.txt`), the title page and the back cover (p. 76) were read at the
 image. Page 2 has only library stamps and is an empty file.
 
+## PDFs and plain text
+
+Typeset versions are attached to the release
+[`fasisms-2-lesung`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/fasisms-2-lesung)
+and on the Internet Archive (30 November 2026):
+<https://archive.org/details/viksne-1930-fasisms-edition>. A reading version (the text in
+paragraphs, line-end hyphens resolved, the two footnotes at the foot of the page, a table of
+contents) and a diplomatic version (the cover and every printed page line by line), each in roman
+type and in Fraktur, as PDF/A, and both as plain text. In the Fraktur PDFs the stroked letters are
+drawn over their base letter, so their text layer holds the base letter (`ſ` for `ꞩ`).
+
+The repository as it stood at this release is archived on Zenodo, citable as
+[doi:10.5281/zenodo.24693191](https://doi.org/10.5281/zenodo.24693191).
+
 ## Notes on the print
 
 - **Printer's errors** are kept (`krhꞩlos` p. 12, `darłaudim` p. 15, `walſt,` p. 20, a missing
