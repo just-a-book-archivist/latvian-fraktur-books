@@ -35,6 +35,20 @@ scan and confirmed or corrected; every stroke and accent decided at the image. N
 **Cover** (17 October 2026): transcribed and checked at the image, in `transcription/cover.txt`.
 The title page is p. 1.
 
+## PDFs and plain text
+
+Typeset versions are attached to the release
+[`pazemigas-2-lesung`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/pazemigas-2-lesung)
+and on the Internet Archive:
+<https://archive.org/details/skalbe-1911-pazemigas-dveseles-edition>. A reading version (the text
+in paragraphs, line-end hyphens resolved, each story on a new page under its title, a table of
+contents) and a diplomatic version (the cover and every printed page line by line), each in roman
+type and in Fraktur, as PDF/A, and both as plain text. In the Fraktur PDFs the stroked letters are
+drawn over their base letter, so their text layer holds the base letter (`ſ` for `ꞩ`).
+
+The repository as it stood at this release is archived on Zenodo, citable as
+[doi:10.5281/zenodo.24732235](https://doi.org/10.5281/zenodo.24732235).
+
 ## Notes on the print
 
 Two kinds of damaged type are easy to misread; both are kept as what the printer meant:
