@@ -9,10 +9,11 @@ p003	print	Seitenfuß rechts	Bogensignatur „1*“ (Sekundasignatur, dritte Sei
 p003	ocr	Z. 1	Die OCR las die Zahl „I“ über dem Titel nicht; am Scan gesetzt (04.10.2026), vor der Galerie.
 p017	print	Seitenfuß	Bogennorm „Paſemigàs dwehſeles“ links, Signatur „2“ rechts (erste Seite des zweiten Bogens: 17 = 16 + 1). Nicht übernommen.
 p019	print	Seitenfuß rechts	Bogensignatur „2*“. Nicht übernommen.
-p019	copy	linker Rand	Der Scan schneidet den linken Rand ab: an vielen Zeilen fehlen im Bild die ersten Buchstaben (sichtbar nur „…aneem“, „…pmaldijees“). Nicht am Scan prüfbar; braucht ein anderes Exemplar.
+p019	copy	linker Rand	Der Scan schneidet den linken Rand ab: an vielen Zeilen fehlen im Bild die ersten Buchstaben (sichtbar nur „…aneem“, „…pmaldijees“). Die Seite ist deshalb aus dem Exemplar der Lettischen Nationalbibliothek gelesen (seit 10.10.2026) und in beiden Korrekturlesungen daran geprüft.
 p019	ocr	nach dem Trenner	Die OCR stellte den Kolumnentitel „Karala krahſnkuris 19“ hinter den Trenner und las dazu „x“ und „4“; entfernt.
 p021	ocr	Z. 1	Die OCR las die Zahl „II“ als „1“; am Scan gesetzt (04.10.2026), vor der Galerie.
-p025	copy	linker Rand	Der Scan schneidet den linken Rand ab, wie p019 (sichtbar nur „…rds.“, „…emeerigo“). Nicht am Scan prüfbar.
+p024	copy	rechter Rand	Der Scan schneidet den rechten Rand ab: an vielen Zeilen fehlen im Bild die letzten Buchstaben. Aus dem Exemplar der Lettischen Nationalbibliothek gelesen (seit 10.10.2026) und in beiden Korrekturlesungen daran geprüft.
+p025	copy	linker Rand	Der Scan schneidet den linken Rand ab, wie p019 (sichtbar nur „…rds.“, „…emeerigo“). Wie p019 aus dem Exemplar der Lettischen Nationalbibliothek gelesen (seit 10.10.2026) und in beiden Korrekturlesungen daran geprüft.
 p032	print	Z. 16, „kà“	Das k ist beschädigt gedruckt: der waagerechte Strich fehlt, die Letter sieht aus wie l (die OCR las „laͤ“). Als „kà“ geschrieben (Entscheidung am Scan, 11.10.2026).
 p033	print	Seitenfuß	Bogennorm „Paſemigàs dwehſeles“, Signatur „3“. Nicht übernommen.
 p035	print	Seitenfuß rechts	Bogensignatur „3*“. Nicht übernommen.
