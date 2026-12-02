@@ -17,6 +17,13 @@ Poems by Kārlis Skalbe (1879–1945), "Dreams and legends".
 
 ## State
 
+**Revision rev01** (2 December 2026): 23 places corrected since the first release, each decided
+at the scan. 21 words, mostly strokes and accents (`dwehꞩeli` for `dwehꞩełi` four times,
+`mehneſtiꞥꞩch` for `mehneſtiꞥſch`), three misread letters (`Peleks`, `Ꞩkaiſtas`, `rudeꞥa`) and
+one real `f` (`fabrikâ`, p. 65); two punctuation marks (pp. 62, 75). Found by measuring on the
+scan and by comparing the word forms with the other Skalbe volumes. Every place is listed in
+[`CORRECTIONS.md`](CORRECTIONS.md).
+
 **Second proofreading complete** (24 October 2026): all 1,229 printed lines compared with their
 image on the scan, for punctuation, line breaks, stanza breaks and lost or doubled lines. On the
 way about 45 words were corrected (mostly strokes and accents the first pass had missed;
@@ -34,14 +41,19 @@ Not included: the series list and the publisher's advertisements (pp. 85–86).
 
 ## PDFs and plain text
 
-Typeset versions are attached to the release [`sapni-2-lesung`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/sapni-2-lesung) and on the Internet Archive (24 October 2026): <https://archive.org/details/skalbe-1912-sapni-un-teikas-edition>. A reading version (the poems
+Typeset versions of the corrected text are attached to the release
+[`sapni-rev01`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/sapni-rev01)
+(2 December 2026) and on the Internet Archive: <https://archive.org/details/skalbe-1912-sapni-un-teikas-edition>.
+The first release, [`sapni-2-lesung`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/sapni-2-lesung)
+(24 October 2026), stays as it was. A reading version (the poems
 set anew, every line of verse on a line of its own, a table of contents at the end) and a
 diplomatic version (page by page, line by line), each in roman type and in Fraktur, as PDF/A,
 and both as plain text. In the Fraktur PDFs the stroked letters are drawn over their base
 letter, so their text layer holds the base letter (`ſ` for `ꞩ`).
 
-The repository as it stood at this release is archived on Zenodo, citable as
-[doi:10.5281/zenodo.23623980](https://doi.org/10.5281/zenodo.23623980).
+The repository as it stood at the first release is archived on Zenodo, citable as
+[doi:10.5281/zenodo.23623980](https://doi.org/10.5281/zenodo.23623980); rev01 gets a DOI of its
+own.
 
 ## Layout of the files
 
