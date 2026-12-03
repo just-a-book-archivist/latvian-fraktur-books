@@ -34,13 +34,25 @@ Not included: the series list and the publisher's advertisements (pp. 41–42).
 
 ## PDFs and plain text
 
-Typeset versions are attached to the release [`ziemelmeitas-2-lesung`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/ziemelmeitas-2-lesung) and on the Internet Archive (22 October 2026): <https://archive.org/details/skalbe-1911-ka-es-braucu-ziemelmeitas-lukoties-edition>. A reading version (paragraphs,
+**Revision rev01** (3 December 2026): 32 places corrected since the first release, each decided
+at the scan. 29 words, mostly strokes and accents (`łoti` for `koti` twice, `eeꞩpłahwis` for
+`eeꞩplahwis` twice, `krekliꞥâ`, `krehꞩlâ`), five misread letters (`kà`, `akmeꞥeem`, `atkal`,
+`ꞩkata`, `zilweks`) and one real `f` (`ꞡiftigi`, p. 20); three punctuation marks (pp. 9, 17,
+27). Found by measuring on the scan and by comparing the word forms with the other Skalbe
+volumes. Every place is listed in [`CORRECTIONS.md`](CORRECTIONS.md).
+
+Typeset versions of the corrected text are attached to the release
+[`ziemelmeitas-rev01`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/ziemelmeitas-rev01)
+(3 December 2026) and on the Internet Archive: <https://archive.org/details/skalbe-1911-ka-es-braucu-ziemelmeitas-lukoties-edition>.
+The first release, [`ziemelmeitas-2-lesung`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/ziemelmeitas-2-lesung)
+(22 October 2026), stays as it was. A reading version (paragraphs,
 line-end hyphens resolved) and a diplomatic version (page by page, line by line), each in roman
 type and in Fraktur, as PDF/A, and both as plain text. In the Fraktur PDFs the stroked letters
 are drawn over their base letter, so their text layer holds the base letter (`ſ` for `ꞩ`).
 
-The repository as it stood at this release is archived on Zenodo, citable as
-[doi:10.5281/zenodo.23572163](https://doi.org/10.5281/zenodo.23572163).
+The repository as it stood at the first release is archived on Zenodo, citable as
+[doi:10.5281/zenodo.23572163](https://doi.org/10.5281/zenodo.23572163); rev01 gets a DOI of its
+own.
 
 ## Layout of the files
 
