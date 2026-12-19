@@ -31,11 +31,15 @@ imprint (p. 2) were read and checked at the image as well.
 ## PDFs and plain text
 
 Typeset versions are attached to the release
-[`kara-gleznas-2-lesung`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/kara-gleznas-2-lesung):
-a reading version (the text in paragraphs, line-end hyphens resolved, each piece on a new page under
+[`kara-gleznas-2-lesung`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/kara-gleznas-2-lesung)
+and on the Internet Archive: <https://archive.org/details/skalbe-1914-kara-gleznas-edition>.
+A reading version (the text in paragraphs, line-end hyphens resolved, each piece on a new page under
 its title, a table of contents) and a diplomatic version (the cover and every printed page line by
 line), both as PDF/A and as plain text. They are set in roman type only: the print is in the
 Eckmann-Schrift, so a Fraktur version would not show it.
+
+The repository as it stood at this release is archived on Zenodo, citable as
+[doi:10.5281/zenodo.25416532](https://doi.org/10.5281/zenodo.25416532).
 
 ## Notes on the print
 
