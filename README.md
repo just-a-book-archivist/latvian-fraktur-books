@@ -27,7 +27,7 @@ Nouveau type with the same letters.
 | [`1912-skalbe-sapni-un-teikas`](1912-skalbe-sapni-un-teikas/) | Kārlis Skalbe, *Sapņi un teikas. Dzejoļi*. Pēterburga: A. Gulbis, [1912]. Poems. | complete: both proofreadings and the cover; corrected in rev01 ([`CORRECTIONS.md`](1912-skalbe-sapni-un-teikas/CORRECTIONS.md)); PDFs in the release [`sapni-rev01`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/sapni-rev01) |
 | [`1930-viksne-fasisms`](1930-viksne-fasisms/) | Pauls Vīksne, *Fašisms un Latvijas armijas kareivju uzdevumi* (*Faꞩchiꞩms un Latwijas armijas kareiwju uſdewumi*). „Spartaks“, 1930. Pamphlet; a badly printed book, see its README. | complete: both proofreadings, the cover and the title page; PDFs in the release [`fasisms-2-lesung`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/fasisms-2-lesung) |
 | [`1913-skalbe-ziemas-pasakas`](1913-skalbe-ziemas-pasakas/) | Kārlis Skalbe, *Ziemas pasakas* (*Seemas Paſakas*). Pēterburga: A. Gulbis, [1913]. Nine fairy tales, prose. | complete: both proofreadings, the cover, the title page and the publisher's advertisements; PDFs in the release [`ziemas-pasakas-2-lesung`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/ziemas-pasakas-2-lesung) |
-| [`1914-skalbe-kara-gleznas`](1914-skalbe-kara-gleznas/) | Kārlis Skalbe, *Kara gleznas* (*Kara gleſnas*). Rīga: J. A. Kukurs, 1914. Sketches from the First World War, prose. | both proofreadings, the cover and the title page complete; PDFs to come |
+| [`1914-skalbe-kara-gleznas`](1914-skalbe-kara-gleznas/) | Kārlis Skalbe, *Kara gleznas* (*Kara gleſnas*). Rīga: J. A. Kukurs, 1914. Sketches from the First World War, prose. | complete: both proofreadings, the cover and the title page; notes in English too; PDFs in the release [`kara-gleznas-2-lesung`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/kara-gleznas-2-lesung) |
 
 Each folder has a `README.md` with the book's details, its source scans and what is still to be
 done.
@@ -61,7 +61,7 @@ What a transcription changes and keeps is set out in
 | | |
 |---|---|
 | `<book>/transcription/pNNN.txt` | **The text.** One file per printed page, lines as printed. Blank pages are empty files. |
-| `<book>/transcription/anmerkungen.tsv` | Notes on single places: printer's signatures, ornaments, stamps, damaged type, doubtful letters and how they were decided. Columns and kinds are in English, the notes themselves in German (see below). |
+| `<book>/transcription/anmerkungen.tsv` | Notes on single places: printer's signatures, ornaments, stamps, damaged type, doubtful letters and how they were decided. Columns and kinds are in English; the notes are in German, for some volumes in English too (see below). |
 | `<book>/pages.tsv` | Printed page → image of the source scan. |
 | `lexicon/forms.tsv` | Every word form confirmed in the Skalbe volumes, in *Sprīdītis* and in the pamphlet of 1930 (same orthography), with volume and count, as printed. |
 | `lexicon/forms-1850.tsv` | The same for the book of 1850 ([`1850-hugenberger-leelajs-kristaps`](1850-hugenberger-leelajs-kristaps/)), kept apart because its spelling differs (`ſemme`, `kuꞧꞧa` against later `ſeme`, `kuꞧa`). |
@@ -82,7 +82,10 @@ Columns: `page` (file name without `.txt`), `kind`, `place`, `note`. The kinds:
 | `corrected` | a place where the transcription departs from the print, and why (e.g. a bracket the printer left open, closed; a misprint that makes no word) |
 
 In `place`, `Z.` means line (*Zeile*) and `Wort` word; `Z. 28, Wort 1` is the first word of line 28.
-The notes are written in German; a translation may follow.
+`ganze Seite` is the whole page, `Titel` the title, `Kopf` the top of the page.
+
+The notes are written in German (`note`). Volumes whose notes have been translated have a further
+column, `note_en`, with the English; the other volumes follow one by one. The German is the original.
 
 The front matter (cover, series lists) and the publisher's advertisements at the end of some
 volumes are not included yet; they were not part of the first proofreading.
