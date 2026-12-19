@@ -3,16 +3,17 @@
 *Latviski:* šeit ir vecu latviešu grāmatu diplomātiskas transkripcijas. Teksts ir atveidots
 tieši tā, kā tas iespiests fraktūrā, vecajā rakstībā; tas nav pielāgots mūsdienu rakstībai.
 Katrs vārds ir salīdzināts ar skenējumu. Grāmatām „Latvju dainu izlase“, „Kā es braucu
-Ziemeļmeitas lūkoties“, „Pazemīgas dvēseles“, „Sapņi un teikas“, „Ziemas pasakas“, „Lielais Kristaps“, „Sprīdītis“ un „Fašisms“ ir pārbaudītas arī pieturzīmes
+Ziemeļmeitas lūkoties“, „Pazemīgas dvēseles“, „Sapņi un teikas“, „Ziemas pasakas“, „Kara gleznas“, „Lielais Kristaps“, „Sprīdītis“ un „Fašisms“ ir pārbaudītas arī pieturzīmes
 un rindas; pārējām
 grāmatām tas vēl tiks darīts. Salikti izdevumi (PDF) ir sadaļā „Releases“.
 
 This repository holds transcriptions of Latvian books printed in Fraktur, in the orthographies
-before the reform of the 1920s: the Skalbe volumes of 1911–1913, Anna Brigadere's play
+before the reform of the 1920s: the Skalbe volumes of 1911–1914, Anna Brigadere's play
 *Sprīdītis* of 1904, a pamphlet of 1930 that still keeps the old spelling, and a book of 1850 in the older spelling before the 1870s. Each page was read anew with OCR from the scans and corrected by
 hand against them. The text is **diplomatic**: it keeps the page as printed — line breaks, long
 `ſ`, the stroked letters of the old orthography, accents — and is not normalised toward modern
-Latvian.
+Latvian. One book, *Kara gleznas* of 1914, is set not in Fraktur but in the Eckmann-Schrift, an Art
+Nouveau type with the same letters.
 
 ## The books
 
@@ -23,9 +24,10 @@ Latvian.
 | [`1911-skalbe-pazemigas-dveseles`](1911-skalbe-pazemigas-dveseles/) | Kārlis Skalbe, *Pazemīgas dvēseles*. Pēterburga: A. Gulbis, 1911. Four stories, prose. | complete: both proofreadings, the cover and the title page; PDFs in the release [`pazemigas-2-lesung`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/pazemigas-2-lesung) |
 | [`1850-hugenberger-leelajs-kristaps`](1850-hugenberger-leelajs-kristaps/) | Kārlis Hūgenbergers, *Leelajs Kristaps jeb Kristus-nessejs*. Jelgava: J. W. Steffenhagen un dehls, 1850. The legend of St Christopher, verse. Older orthography, see its README. | complete: both proofreadings, the cover and the title page; PDFs in the release [`kristaps-2-lesung`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/kristaps-2-lesung) |
 | [`1904-brigadere-spriditis`](1904-brigadere-spriditis/) | Anna Brigadere, *Sprīdītis*. Rīga: G. Schönfeldt, 1904. Fairy-tale play in seven tableaux. | complete: both proofreadings, the cover and the title page; PDFs in the release [`spriditis-2-lesung`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/spriditis-2-lesung) |
-| [`1912-skalbe-sapni-un-teikas`](1912-skalbe-sapni-un-teikas/) | Kārlis Skalbe, *Sapņi un teikas. Dzejoļi*. Pēterburga: A. Gulbis, [1912]. Poems. | complete: both proofreadings and the cover; PDFs in the release [`sapni-2-lesung`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/sapni-2-lesung) |
+| [`1912-skalbe-sapni-un-teikas`](1912-skalbe-sapni-un-teikas/) | Kārlis Skalbe, *Sapņi un teikas. Dzejoļi*. Pēterburga: A. Gulbis, [1912]. Poems. | complete: both proofreadings and the cover; corrected in rev01 ([`CORRECTIONS.md`](1912-skalbe-sapni-un-teikas/CORRECTIONS.md)); PDFs in the release [`sapni-rev01`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/sapni-rev01) |
 | [`1930-viksne-fasisms`](1930-viksne-fasisms/) | Pauls Vīksne, *Fašisms un Latvijas armijas kareivju uzdevumi* (*Faꞩchiꞩms un Latwijas armijas kareiwju uſdewumi*). „Spartaks“, 1930. Pamphlet; a badly printed book, see its README. | complete: both proofreadings, the cover and the title page; PDFs in the release [`fasisms-2-lesung`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/fasisms-2-lesung) |
 | [`1913-skalbe-ziemas-pasakas`](1913-skalbe-ziemas-pasakas/) | Kārlis Skalbe, *Ziemas pasakas* (*Seemas Paſakas*). Pēterburga: A. Gulbis, [1913]. Nine fairy tales, prose. | complete: both proofreadings, the cover, the title page and the publisher's advertisements; PDFs in the release [`ziemas-pasakas-2-lesung`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/ziemas-pasakas-2-lesung) |
+| [`1914-skalbe-kara-gleznas`](1914-skalbe-kara-gleznas/) | Kārlis Skalbe, *Kara gleznas* (*Kara gleſnas*). Rīga: J. A. Kukurs, 1914. Sketches from the First World War, prose. | both proofreadings, the cover and the title page complete; PDFs to come |
 
 Each folder has a `README.md` with the book's details, its source scans and what is still to be
 done.
@@ -33,16 +35,18 @@ done.
 ## How the texts are made
 
 1. **Scans** from the Internet Archive (University of Toronto copies) and from the National
-   Library of Latvia (the 1850 book, *Sprīdītis*, *Ziemas pasakas*, the pamphlet of 1930, and three pages of *Pazemīgas dvēseles*). `pages.tsv` in each book folder says which image
+   Library of Latvia (the 1850 book, *Sprīdītis*, *Ziemas pasakas*, *Kara gleznas*, the pamphlet of 1930, and three pages of *Pazemīgas dvēseles*). `pages.tsv` in each book folder says which image
    is which printed page, so every line can be checked against the print.
 2. **OCR** with Tesseract and the Fraktur model `frak2021`, with every dictionary switched off,
    so that nothing is "corrected" toward German or modern Latvian. The result is only a draft:
    the model does not know the stroked letters (`ꞩ ꞥ ł ꞧ ꞣ ꞡ`) and misreads most accents.
    *Sprīdītis* was read with a model fine-tuned on the confirmed lines of the Skalbe volumes,
-   which knows them; its reading is a draft all the same.
+   which knows them; its reading is a draft all the same. *Kara gleznas* needed a model of its own for
+   its type, trained on the first pages once they had been corrected.
 3. **First proofreading:** every word of a book is shown as a cut-out from the scan next to its
    transcription and confirmed or corrected by a person; each stroke and accent is decided at the
-   image. Nothing in the text was corrected automatically.
+   image. Nothing in the text was corrected automatically. In *Kara gleznas* most words after p. 17 were
+   confirmed not one by one but with their line, in the second proofreading.
 4. **Second proofreading:** every printed line is shown as an image above its transcription and
    checked for what a word-by-word check does not see: punctuation, hyphens, line breaks,
    paragraph indents, lost or doubled lines. Done for every book listed above.
@@ -75,7 +79,7 @@ Columns: `page` (file name without `.txt`), `kind`, `place`, `note`. The kinds:
 | `ocr` | a misreading of the OCR that was put right (the transcription follows the scan) |
 | `reading` | a doubtful letter and how it was decided |
 | `text` | the text itself, e.g. a German quotation inside a Latvian poem |
-| `corrected` | a place where the transcription departs from the print, and why (e.g. a bracket the printer left open, closed) |
+| `corrected` | a place where the transcription departs from the print, and why (e.g. a bracket the printer left open, closed; a misprint that makes no word) |
 
 In `place`, `Z.` means line (*Zeile*) and `Wort` word; `Z. 28, Wort 1` is the first word of line 28.
 The notes are written in German; a translation may follow.

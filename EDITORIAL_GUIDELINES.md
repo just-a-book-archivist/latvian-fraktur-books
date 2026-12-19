@@ -50,7 +50,9 @@ prose, titles, separators) is in each book's `README.md`.
 
 Damaged type and printer's errors stay in the text as printed and are noted in
 `anmerkungen.tsv`. A misprint that makes no word may be corrected when the intended form is
-beyond doubt; each such place would be listed below. So far there are none.
+beyond doubt, and a letter that stands upside down is written as the letter meant; each such place has a
+note of the kind `corrected` in the book's `anmerkungen.tsv`, with what the print has. Most of them are in
+*Kara gleznas* (1914).
 
 ## Normalised
 
