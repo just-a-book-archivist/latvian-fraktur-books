@@ -41,6 +41,18 @@ the same form is confirmed in another volume; they were compared with their line
 The half-title and title page (pp. 1, 3), and the censor's note and printer's imprint (p. 4) were
 read and checked at the image as well. The copy has only the library's binding, no printed cover.
 
+## PDFs and plain text
+
+Typeset versions are attached to the release
+[`kurzeme-2-lesung`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/kurzeme-2-lesung)
+and on the Internet Archive: <https://archive.org/details/skalbe-1918-kurzeme-edition>.
+A reading version (the text in paragraphs, line-end hyphens resolved, each of the two pieces on a new
+page under its title, a table of contents) and a diplomatic version (every printed page line by line),
+both as PDF/A, in roman type and in Fraktur, and as plain text.
+
+The repository as it stood at this release is archived on Zenodo, citable as
+[doi:10.5281/zenodo.25452584](https://doi.org/10.5281/zenodo.25452584).
+
 ## Notes on the print
 
 - **Too little ink.** Thin strokes and accents are often printed only in part, above all the stroke
