@@ -52,8 +52,9 @@ Damaged type and printer's errors stay in the text as printed and are noted in
 `anmerkungen.tsv`. A misprint that makes no word may be corrected when the intended form is
 beyond doubt, and a letter that stands upside down is written as the letter meant; each such place has a
 note of the kind `corrected` in the book's `anmerkungen.tsv`, with what the print has. Most of them are in
-*Kara gleznas* (1914). In *Kurzeme* (1918) every misprint stays in the text as printed; they are put right
-only in the reading version, listed in the book's `transcription/lesefassung.tsv`.
+*Kara gleznas* (1914). In *Kurzeme* (1918) and *Sirds un saule* (1911) every misprint stays in the text as
+printed; in *Kurzeme* they are put right only in the reading version, listed in the book's
+`transcription/lesefassung.tsv`.
 
 ## Normalised
 
