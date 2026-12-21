@@ -35,10 +35,23 @@ punctuation, line breaks and stanza breaks. In the first proofreading, which goe
 1665 of the 2515 words were accepted without a look of their own, because the OCR was sure of them
 and the same form is confirmed in another volume; they were compared with their lines in the second.
 Before publication the text was read once more in context and every accented word was looked at
-again on the scan; eight words were corrected, and a title the OCR had lost was added (p. 24).
+again on the scan; nine words were corrected, a title the OCR had lost was added (p. 24), and the
+rows of three dots were set wide (`. . .`), as in the print.
 
 The cover (`transcription/cover.txt`), the title page (p. 1), the printer's imprint (p. 2) and the
 back cover (`p042.txt`) were copied and checked at the image as well.
+
+## PDFs and plain text
+
+Typeset versions are attached to the release
+[`sirds-un-saule-2-lesung`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/sirds-un-saule-2-lesung)
+and on the Internet Archive: <https://archive.org/details/skalbe-1911-sirds-un-saule-edition>.
+A reading version (the poems set anew, every line of verse on a line of its own, a table of contents)
+and a diplomatic version (every printed page line by line), both as PDF/A, in roman type and in
+Fraktur, and as plain text.
+
+The repository as it stood at this release is archived on Zenodo, citable as
+[doi:10.5281/zenodo.25493866](https://doi.org/10.5281/zenodo.25493866).
 
 ## Notes on the print
 
