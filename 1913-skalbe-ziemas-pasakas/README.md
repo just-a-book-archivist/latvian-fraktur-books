@@ -30,7 +30,7 @@ the image (29 November 2026).
 
 ## PDFs and plain text
 
-**Revision rev01** (December 2026): 81 places corrected since the first release, each decided at the
+**Revision rev01** (22 December 2026): 81 places corrected since the first release, each decided at the
 scan. 33 words: 18 accents (`labôs`, `pretìm`, `auꞩîs`), strokes (`łoti` for `koti` three times,
 `atpakał` for `atpakak` three times, `Ꞩahpes`) and misread letters (`Augſtu`, `nupat`); one whole
 printed line that the OCR had lost beside the initial of p. 55; and 47 punctuation marks, mostly
@@ -49,8 +49,9 @@ printed page line by line, with the printed contents), each in roman type and in
 PDF/A, and both as plain text. In the Fraktur PDFs the stroked letters are drawn over their base
 letter, so their text layer holds the base letter (`ſ` for `ꞩ`).
 
-The repository as it stood at the first release is archived on Zenodo, citable as
-[doi:10.5281/zenodo.24650112](https://doi.org/10.5281/zenodo.24650112).
+The repository as it stood at each release is archived on Zenodo, citable as
+[doi:10.5281/zenodo.25535215](https://doi.org/10.5281/zenodo.25535215) (rev01); the first release
+stays citable as [doi:10.5281/zenodo.24650112](https://doi.org/10.5281/zenodo.24650112).
 
 ## Notes on the print
 
