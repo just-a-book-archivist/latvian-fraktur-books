@@ -51,8 +51,11 @@ type and in Fraktur, as PDF/A, and both as plain text. In the Fraktur PDFs the s
 are drawn over their base letter, so their text layer holds the base letter (`ſ` for `ꞩ`).
 
 The repository as it stood at the first release is archived on Zenodo, citable as
-[doi:10.5281/zenodo.23572163](https://doi.org/10.5281/zenodo.23572163); rev01 gets a DOI of its
-own.
+[doi:10.5281/zenodo.23572163](https://doi.org/10.5281/zenodo.23572163). Zenodo did not archive the
+release of rev01 separately, so rev01 has no DOI of its own; its text is contained in the
+snapshot of the whole repository of 19 December 2026,
+[doi:10.5281/zenodo.25416532](https://doi.org/10.5281/zenodo.25416532) (listed there under the
+release `kara-gleznas-2-lesung`), and in every later one.
 
 ## Layout of the files
 
