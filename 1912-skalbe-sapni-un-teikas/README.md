@@ -51,9 +51,9 @@ diplomatic version (page by page, line by line), each in roman type and in Frakt
 and both as plain text. In the Fraktur PDFs the stroked letters are drawn over their base
 letter, so their text layer holds the base letter (`ſ` for `ꞩ`).
 
-The repository as it stood at the first release is archived on Zenodo, citable as
-[doi:10.5281/zenodo.23623980](https://doi.org/10.5281/zenodo.23623980); rev01 gets a DOI of its
-own.
+The repository as it stood at each release is archived on Zenodo. Citable, newest first:
+rev01 as [doi:10.5281/zenodo.24758609](https://doi.org/10.5281/zenodo.24758609), the first
+release as [doi:10.5281/zenodo.23623980](https://doi.org/10.5281/zenodo.23623980).
 
 ## Layout of the files
 
