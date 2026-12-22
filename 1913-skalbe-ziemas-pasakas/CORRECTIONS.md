@@ -4,6 +4,21 @@ Changes to the text after its first release, newest revision first. `page` is th
 `transcription/`, `line` the line in that file (blank lines counted). The earlier releases stay
 as they are; each revision is a release with a DOI of its own.
 
+## rev02 (2026-12-22)
+
+6 places on 6 pages.
+
+| page | line | before | after |
+|---|---|---|---|
+| p031 | 38 | – | `* * *` |
+| p031 |  | layout | indents, blank lines |
+| p032 | 10 | `neuſꞣer?.` | `neuſꞣeꞧ.` |
+| p036 | 20 | `kurôs` | `kuꞧôs` |
+| p070 | 7 | `mahkoꞥi..` | `mahkoꞥi.` |
+| p074 | 31 | – | `ꞩwars.` |
+| p074 |  | layout | indents, blank lines |
+| p083 | 25 | `wirꞩû..` | `wirꞩû.` |
+
 ## rev01 (2026-12-22)
 
 81 places on 33 pages.

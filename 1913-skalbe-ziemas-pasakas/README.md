@@ -21,14 +21,20 @@ tales"), among them his best-known tale, *Kaķīša dzirnavas* ("The kitten's mi
 **First and second proofreading complete** (29 November 2026): every word compared with its
 image on the scan and confirmed or corrected, every stroke and accent decided at the image; and
 every printed line compared with its image for punctuation, hyphens, line breaks and indents.
-About 920 places differ from the OCR. After the first release the text was reviewed again (rev01,
-below).
+About 920 places differ from the OCR. After the first release the text was reviewed again (rev01 and
+rev02, below).
 
 The cover (`transcription/cover.txt`), the title page (p. 1), its back with the printer's
 imprint (p. 2), the publisher's advertisements (pp. 111–112) and the price (p. 114) were read at
 the image (29 November 2026).
 
 ## PDFs and plain text
+
+**Revision rev02** (22 December 2026): six places that were still wrong in rev01. The last line of
+p. 74, the single word `ꞩwars.`, had been lost by the OCR, so the sentence broke off at the foot of the
+page, and the three asterisks at the foot of p. 31 were missing. The stroke of `ꞧ` was overlooked in two
+words (`neuſꞣeꞧ` p. 32, there with a question mark that is not in the print, and `kuꞧôs` p. 36), and a
+full stop stood double on pp. 70 and 83.
 
 **Revision rev01** (22 December 2026): 81 places corrected since the first release, each decided at the
 scan. 33 words: 18 accents (`labôs`, `pretìm`, `auꞩîs`), strokes (`łoti` for `koti` three times,
@@ -39,10 +45,11 @@ Paragraphs are put right on pp. 12 and 84. Every place is
 listed in [`CORRECTIONS.md`](CORRECTIONS.md).
 
 Typeset versions of the corrected text are attached to the release
-[`ziemas-pasakas-rev01`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/ziemas-pasakas-rev01)
+[`ziemas-pasakas-rev02`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/ziemas-pasakas-rev02)
 and on the Internet Archive: <https://archive.org/details/skalbe-1913-ziemas-pasakas-edition>.
-The first release, [`ziemas-pasakas-2-lesung`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/ziemas-pasakas-2-lesung)
-(29 November 2026), stays as it was. A reading version (the text in
+The earlier releases, [`ziemas-pasakas-2-lesung`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/ziemas-pasakas-2-lesung)
+(29 November 2026) and [`ziemas-pasakas-rev01`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/ziemas-pasakas-rev01)
+(22 December 2026), stay as they were. A reading version (the text in
 paragraphs, line-end hyphens resolved, each tale on a new page under its title, the publisher's
 advertisements line by line, a table of contents) and a diplomatic version (the cover and every
 printed page line by line, with the printed contents), each in roman type and in Fraktur, as
