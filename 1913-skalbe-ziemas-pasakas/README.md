@@ -57,8 +57,9 @@ PDF/A, and both as plain text. In the Fraktur PDFs the stroked letters are drawn
 letter, so their text layer holds the base letter (`ſ` for `ꞩ`).
 
 The repository as it stood at each release is archived on Zenodo, citable as
-[doi:10.5281/zenodo.25535215](https://doi.org/10.5281/zenodo.25535215) (rev01); the first release
-stays citable as [doi:10.5281/zenodo.24650112](https://doi.org/10.5281/zenodo.24650112).
+[doi:10.5281/zenodo.25539473](https://doi.org/10.5281/zenodo.25539473) (rev02); the earlier
+releases stay citable as [doi:10.5281/zenodo.25535215](https://doi.org/10.5281/zenodo.25535215) (rev01) and
+[doi:10.5281/zenodo.24650112](https://doi.org/10.5281/zenodo.24650112) (first release).
 
 ## Notes on the print
 
