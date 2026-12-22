@@ -2,9 +2,9 @@
 
 *Latviski:* Kārļa Skalbes deviņas pasakas „Ziemas pasakas“, diplomātiska transkripcija vecajā
 rakstībā. Pirmā un otrā korektūra ir pabeigtas:
-visi 16 223 vārdi un visas 2236 rindas ir salīdzinātas ar skenējumu.
+visi 16 229 vārdi un visas 2237 rindas ir salīdzinātas ar skenējumu.
 
-Nine fairy tales in prose by Kārlis Skalbe (1879–1945), *Seemas Paſakas* in the print ("Winter
+Nine fairy tales in prose by Kārlis Skalbe (1879–1945), *Seemas Paꞩakas* in the print ("Winter
 tales"), among them his best-known tale, *Kaķīša dzirnavas* ("The kitten's mill").
 
 | | |
@@ -21,7 +21,8 @@ tales"), among them his best-known tale, *Kaķīša dzirnavas* ("The kitten's mi
 **First and second proofreading complete** (29 November 2026): every word compared with its
 image on the scan and confirmed or corrected, every stroke and accent decided at the image; and
 every printed line compared with its image for punctuation, hyphens, line breaks and indents.
-About 920 places differ from the OCR.
+About 920 places differ from the OCR. After the first release the text was reviewed again (rev01,
+below).
 
 The cover (`transcription/cover.txt`), the title page (p. 1), its back with the printer's
 imprint (p. 2), the publisher's advertisements (pp. 111–112) and the price (p. 114) were read at
@@ -29,17 +30,26 @@ the image (29 November 2026).
 
 ## PDFs and plain text
 
-Typeset versions are attached to the release
-[`ziemas-pasakas-2-lesung`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/ziemas-pasakas-2-lesung)
-and on the Internet Archive (29 November 2026):
-<https://archive.org/details/skalbe-1913-ziemas-pasakas-edition>. A reading version (the text in
+**Revision rev01** (December 2026): 81 places corrected since the first release, each decided at the
+scan. 33 words: 18 accents (`labôs`, `pretìm`, `auꞩîs`), strokes (`łoti` for `koti` three times,
+`atpakał` for `atpakak` three times, `Ꞩahpes`) and misread letters (`Augſtu`, `nupat`); one whole
+printed line that the OCR had lost beside the initial of p. 55; and 47 punctuation marks, mostly
+the single quotation marks `‚ ‘` inside a speech (pp. 91–96), and seven lost exclamation marks.
+Paragraphs are put right on pp. 12 and 84. Every place is
+listed in [`CORRECTIONS.md`](CORRECTIONS.md).
+
+Typeset versions of the corrected text are attached to the release
+[`ziemas-pasakas-rev01`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/ziemas-pasakas-rev01)
+and on the Internet Archive: <https://archive.org/details/skalbe-1913-ziemas-pasakas-edition>.
+The first release, [`ziemas-pasakas-2-lesung`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/ziemas-pasakas-2-lesung)
+(29 November 2026), stays as it was. A reading version (the text in
 paragraphs, line-end hyphens resolved, each tale on a new page under its title, the publisher's
 advertisements line by line, a table of contents) and a diplomatic version (the cover and every
 printed page line by line, with the printed contents), each in roman type and in Fraktur, as
 PDF/A, and both as plain text. In the Fraktur PDFs the stroked letters are drawn over their base
 letter, so their text layer holds the base letter (`ſ` for `ꞩ`).
 
-The repository as it stood at this release is archived on Zenodo, citable as
+The repository as it stood at the first release is archived on Zenodo, citable as
 [doi:10.5281/zenodo.24650112](https://doi.org/10.5281/zenodo.24650112).
 
 ## Notes on the print
