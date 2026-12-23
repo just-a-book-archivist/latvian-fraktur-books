@@ -34,7 +34,7 @@ Not included: the series list and the publisher's advertisements (pp. 41–42).
 
 ## PDFs and plain text
 
-**Revision rev02** (December 2026): 48 words corrected on 22 pages, each decided at the scan:
+**Revision rev02** (23 December 2026): 48 words corrected on 22 pages, each decided at the scan:
 29 accents (20 that the text had lost or had with the wrong sign, `debeꞩîs` three times, `azîs`, `ꞩmiltîs`; nine that are
 not in the print, `wiꞥam` for `wiꞥàm` six times), 14 strokes (`ꞩołeem`, `baꞧ`, `ſchaineem`), one word with both
 (`kuſteꞩchanàs`), and four words with a letter wrong, lost or too many (`ꞩkaidri`, `iſjautat`, `bij`, `paꞩkatijàs`). Found by measuring the accents on the scan and by reading the whole book with two more OCR
@@ -58,8 +58,9 @@ line-end hyphens resolved) and a diplomatic version (page by page, line by line)
 type and in Fraktur, as PDF/A, and both as plain text. In the Fraktur PDFs the stroked letters
 are drawn over their base letter, so their text layer holds the base letter (`ſ` for `ꞩ`).
 
-The repository as it stood at the first release is archived on Zenodo, citable as
-[doi:10.5281/zenodo.23572163](https://doi.org/10.5281/zenodo.23572163). Zenodo did not archive the
+The repository as it stood at the release of rev02 is archived on Zenodo, citable as
+[doi:10.5281/zenodo.25578805](https://doi.org/10.5281/zenodo.25578805); the first release stays
+citable as [doi:10.5281/zenodo.23572163](https://doi.org/10.5281/zenodo.23572163). Zenodo did not archive the
 release of rev01 separately, so rev01 has no DOI of its own; its text is contained in the
 snapshot of the whole repository of 19 December 2026,
 [doi:10.5281/zenodo.25416532](https://doi.org/10.5281/zenodo.25416532) (listed there under the
