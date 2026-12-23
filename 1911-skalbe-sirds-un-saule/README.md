@@ -43,7 +43,7 @@ back cover (`p042.txt`) were copied and checked at the image as well.
 
 ## PDFs and plain text
 
-**Revision rev01** (December 2026): two words corrected since the first release, each decided at the scan: `manàm` for
+**Revision rev01** (23 December 2026): two words corrected since the first release, each decided at the scan: `manàm` for
 `manam` (p. 11) and `aweniꞥ` for `awenin` (p. 36). See [`CORRECTIONS.md`](CORRECTIONS.md).
 
 Typeset versions of the corrected text are attached to the release
@@ -54,8 +54,9 @@ A reading version (the poems set anew, every line of verse on a line of its own,
 and a diplomatic version (every printed page line by line), both as PDF/A, in roman type and in
 Fraktur, and as plain text.
 
-The repository as it stood at the first release is archived on Zenodo, citable as
-[doi:10.5281/zenodo.25493866](https://doi.org/10.5281/zenodo.25493866).
+The repository as it stood at the release of rev01 is archived on Zenodo, citable as
+[doi:10.5281/zenodo.25579325](https://doi.org/10.5281/zenodo.25579325); the first release stays
+citable as [doi:10.5281/zenodo.25493866](https://doi.org/10.5281/zenodo.25493866).
 
 ## Notes on the print
 
