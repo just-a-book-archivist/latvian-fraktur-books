@@ -34,6 +34,13 @@ Not included: the series list and the publisher's advertisements (pp. 41–42).
 
 ## PDFs and plain text
 
+**Revision rev02** (December 2026): 48 words corrected on 22 pages, each decided at the scan:
+29 accents (20 that the text had lost or had with the wrong sign, `debeꞩîs` three times, `azîs`, `ꞩmiltîs`; nine that are
+not in the print, `wiꞥam` for `wiꞥàm` six times), 14 strokes (`ꞩołeem`, `baꞧ`, `ſchaineem`), one word with both
+(`kuſteꞩchanàs`), and four words with a letter wrong, lost or too many (`ꞩkaidri`, `iſjautat`, `bij`, `paꞩkatijàs`). Found by measuring the accents on the scan and by reading the whole book with two more OCR
+models. One word stays open: `puhpoli` (p. 29) may have a stroke through the `l`; it is too faint on the
+scan to decide, and the word stays without it.
+
 **Revision rev01** (3 December 2026): 32 places corrected since the first release, each decided
 at the scan. 29 words, mostly strokes and accents (`łoti` for `koti` twice, `eeꞩpłahwis` for
 `eeꞩplahwis` twice, `krekliꞥâ`, `krehꞩlâ`), five misread letters (`kà`, `akmeꞥeem`, `atkal`,
@@ -42,10 +49,11 @@ at the scan. 29 words, mostly strokes and accents (`łoti` for `koti` twice, `ee
 volumes. Every place is listed in [`CORRECTIONS.md`](CORRECTIONS.md).
 
 Typeset versions of the corrected text are attached to the release
-[`ziemelmeitas-rev01`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/ziemelmeitas-rev01)
-(3 December 2026) and on the Internet Archive: <https://archive.org/details/skalbe-1911-ka-es-braucu-ziemelmeitas-lukoties-edition>.
-The first release, [`ziemelmeitas-2-lesung`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/ziemelmeitas-2-lesung)
-(22 October 2026), stays as it was. A reading version (paragraphs,
+[`ziemelmeitas-rev02`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/ziemelmeitas-rev02)
+and on the Internet Archive: <https://archive.org/details/skalbe-1911-ka-es-braucu-ziemelmeitas-lukoties-edition>.
+The earlier releases, [`ziemelmeitas-2-lesung`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/ziemelmeitas-2-lesung)
+(22 October 2026) and [`ziemelmeitas-rev01`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/ziemelmeitas-rev01)
+(3 December 2026), stay as they were. A reading version (paragraphs,
 line-end hyphens resolved) and a diplomatic version (page by page, line by line), each in roman
 type and in Fraktur, as PDF/A, and both as plain text. In the Fraktur PDFs the stroked letters
 are drawn over their base letter, so their text layer holds the base letter (`ſ` for `ꞩ`).
@@ -55,7 +63,7 @@ The repository as it stood at the first release is archived on Zenodo, citable a
 release of rev01 separately, so rev01 has no DOI of its own; its text is contained in the
 snapshot of the whole repository of 19 December 2026,
 [doi:10.5281/zenodo.25416532](https://doi.org/10.5281/zenodo.25416532) (listed there under the
-release `kara-gleznas-2-lesung`), and in every later one.
+release `kara-gleznas-2-lesung`).
 
 ## Layout of the files
 

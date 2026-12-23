@@ -20,7 +20,7 @@ Nouveau type with the same letters.
 | Folder | Book | State |
 |---|---|---|
 | [`1911-skalbe-latvju-dainu-izlase-iii`](1911-skalbe-latvju-dainu-izlase-iii/) | Kārlis Skalbe (ed.), *Latvju dainu izlase* III: *Dziesmas un jaunība*. Pēterburga: A. Gulbis, [1911]. Folk songs. | complete: both proofreadings and the cover; corrected in rev01 ([`CORRECTIONS.md`](1911-skalbe-latvju-dainu-izlase-iii/CORRECTIONS.md)); PDFs in the release [`dainas-rev01`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/dainas-rev01) |
-| [`1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties`](1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties/) | Kārlis Skalbe, *Kā es braucu Ziemeļmeitas lūkoties*. Pēterburga: A. Gulbis, [1911]. Fairy tale, prose. | complete: both proofreadings and the cover; corrected in rev01 ([`CORRECTIONS.md`](1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties/CORRECTIONS.md)); PDFs in the release [`ziemelmeitas-rev01`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/ziemelmeitas-rev01) |
+| [`1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties`](1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties/) | Kārlis Skalbe, *Kā es braucu Ziemeļmeitas lūkoties*. Pēterburga: A. Gulbis, [1911]. Fairy tale, prose. | complete: both proofreadings and the cover; corrected in rev01 and rev02 ([`CORRECTIONS.md`](1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties/CORRECTIONS.md)); PDFs in the release [`ziemelmeitas-rev01`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/ziemelmeitas-rev01) |
 | [`1911-skalbe-pazemigas-dveseles`](1911-skalbe-pazemigas-dveseles/) | Kārlis Skalbe, *Pazemīgas dvēseles*. Pēterburga: A. Gulbis, 1911. Four stories, prose. | complete: both proofreadings, the cover and the title page; PDFs in the release [`pazemigas-2-lesung`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/pazemigas-2-lesung) |
 | [`1850-hugenberger-leelajs-kristaps`](1850-hugenberger-leelajs-kristaps/) | Kārlis Hūgenbergers, *Leelajs Kristaps jeb Kristus-nessejs*. Jelgava: J. W. Steffenhagen un dehls, 1850. The legend of St Christopher, verse. Older orthography, see its README. | complete: both proofreadings, the cover and the title page; PDFs in the release [`kristaps-2-lesung`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/kristaps-2-lesung) |
 | [`1904-brigadere-spriditis`](1904-brigadere-spriditis/) | Anna Brigadere, *Sprīdītis*. Rīga: G. Schönfeldt, 1904. Fairy-tale play in seven tableaux. | complete: both proofreadings, the cover and the title page; PDFs in the release [`spriditis-2-lesung`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/spriditis-2-lesung) |
@@ -91,8 +91,9 @@ In `place`, `Z.` means line (*Zeile*) and `Wort` word; `Z. 28, Wort 1` is the fi
 The notes are written in German (`note`). Volumes whose notes have been translated have a further
 column, `note_en`, with the English; the other volumes follow one by one. The German is the original.
 
-The front matter (cover, series lists) and the publisher's advertisements at the end of some
-volumes are not included yet; they were not part of the first proofreading.
+Lists of a series and the publisher's advertisements for other books are not part of the edition; each
+book's `README.md` names the pages, and the scans show them. The one exception is *Ziemas pasakas*, where they were
+transcribed and checked.
 
 ## The characters
 

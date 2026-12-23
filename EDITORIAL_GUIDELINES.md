@@ -44,6 +44,7 @@ prose, titles, separators) is in each book's `README.md`.
 | Running heads | left out, title and page number alike. The page number is in the file name. |
 | Printer's signatures | the signature at the foot of a sheet's first and third page (`1*`, `2`), and the short title beside it, left out and noted. |
 | Ornaments, rules | left out and noted; the short rule under each poem in *Sapņi un teikas* is left out without a note. |
+| Publisher's advertisements | lists of a series, price lists and advertisements for other books are left out; the book's `README.md` names the pages. Kept in *Ziemas pasakas*, where they had been checked before this rule. |
 | Stamps, pencil | owners' and library stamps, shelf marks in pencil: not print, left out and noted. |
 
 ## Errors of the print
