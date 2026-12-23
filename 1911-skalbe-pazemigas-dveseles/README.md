@@ -9,13 +9,17 @@ Four stories in prose by Kārlis Skalbe (1879–1945), "Humble souls".
 | | |
 |---|---|
 | Title page | `Karła Ꞩkalbes / Paſemigàs / dwehꞩeles / Peterburgâ, 1911 / A. Gulbja apgahdibâ` |
-| Published | Pēterburga (St Petersburg): A. Gulbis, 1911. Series „Uniwerſala Biblioteka“. |
+| Published | Pēterburga (St Petersburg): A. Gulbis, 1911. Series „Uniwerſala Biblioteka“, no. 9; price 10 kopecks (cover). |
 | Printed | Grahmatu drukatawa „Baltika“, Sloka |
 | Contents | I *Karała krahꞩnkuris* (pp. 3–19), II *Nabaga bramins* (pp. 21–27), III *Derwiꞩchs* (pp. 29–42), IV *Namiꞥꞩch ſem wihtoleem* (pp. 43–56); each with a half-title. |
 | Language | Latvian, old orthography, Fraktur. |
-| Source | University of Toronto copy (owner's stamp „Dr. A. DORITSCH“), scanned by the Internet Archive: <https://archive.org/details/pazemigasdwehsel00skaluoft/>. Pages 19, 24 and 25 from the National Library of Latvia's copy (see below). |
+| Source | University of Toronto copy (owner's stamp „Dr. A. DORITSCH“), scanned by the Internet Archive: <https://archive.org/details/pazemigasdwehsel00skaluoft/>. Pages 19, 24 and 25 and two lines of the cover from the National Library of Latvia's copy (see below). |
 
 ## State
+
+**Revision rev01** (December 2026): 49 words on 31 pages corrected since the first release, each decided at the scan: 17 with a
+wrong or an extra letter (ten of them a `t` where the print has `k`), 21 with a stroke lost or added, 11 with a wrong accent. The
+cover gained two printed lines, the number in the series and the price (`Nr. 9`, `10 kap.`). See [`CORRECTIONS.md`](CORRECTIONS.md).
 
 **Review before the release** (1 December 2026): 52 places corrected after a comparison of the
 word forms with the other volumes and measurements on the scan, each decided at the image: 45
@@ -33,20 +37,22 @@ were removed.
 scan and confirmed or corrected; every stroke and accent decided at the image. Now 8,792 words.
 
 **Cover** (17 October 2026): transcribed and checked at the image, in `transcription/cover.txt`.
-The title page is p. 1.
+Its lines 9 and 10 were added in rev01. The title page is p. 1.
 
 ## PDFs and plain text
 
-Typeset versions are attached to the release
-[`pazemigas-2-lesung`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/pazemigas-2-lesung)
+Typeset versions of the corrected text are attached to the release
+[`pazemigas-rev01`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/pazemigas-rev01)
 and on the Internet Archive:
-<https://archive.org/details/skalbe-1911-pazemigas-dveseles-edition>. A reading version (the text
+<https://archive.org/details/skalbe-1911-pazemigas-dveseles-edition>. The first release,
+[`pazemigas-2-lesung`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/pazemigas-2-lesung)
+(1 December 2026), stays as it was. A reading version (the text
 in paragraphs, line-end hyphens resolved, each story on a new page under its title, a table of
 contents) and a diplomatic version (the cover and every printed page line by line), each in roman
 type and in Fraktur, as PDF/A, and both as plain text. In the Fraktur PDFs the stroked letters are
 drawn over their base letter, so their text layer holds the base letter (`ſ` for `ꞩ`).
 
-The repository as it stood at this release is archived on Zenodo, citable as
+The repository as it stood at the first release is archived on Zenodo, citable as
 [doi:10.5281/zenodo.24732235](https://doi.org/10.5281/zenodo.24732235).
 
 ## Notes on the print
@@ -84,4 +90,5 @@ p. 34.
 In that scan the text of pp. 19, 24 and 25 is cut off at the inner margin. These three pages are
 read from the copy of the National Library of Latvia (shelf mark LA/4297,
 <https://gramatas.lndb.lv/viewerOpener?id=676815>), same setting, same line breaks; `pages.tsv`
-links the images.
+links the images. On the cover, the library's binding strip hides the number and the price; these two lines are read from the same
+copy ([image](https://gramatas.lndb.lv/periodika2-viewer/img/page?pid=IMG00005&issue=676815)).
