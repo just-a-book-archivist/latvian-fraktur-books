@@ -17,7 +17,7 @@ Four stories in prose by Kārlis Skalbe (1879–1945), "Humble souls".
 
 ## State
 
-**Revision rev01** (December 2026): 49 words on 31 pages corrected since the first release, each decided at the scan: 17 with a
+**Revision rev01** (23 December 2026): 49 words on 31 pages corrected since the first release, each decided at the scan: 17 with a
 wrong or an extra letter (ten of them a `t` where the print has `k`), 21 with a stroke lost or added, 11 with a wrong accent. The
 cover gained two printed lines, the number in the series and the price (`Nr. 9`, `10 kap.`). See [`CORRECTIONS.md`](CORRECTIONS.md).
 
@@ -52,8 +52,9 @@ contents) and a diplomatic version (the cover and every printed page line by lin
 type and in Fraktur, as PDF/A, and both as plain text. In the Fraktur PDFs the stroked letters are
 drawn over their base letter, so their text layer holds the base letter (`ſ` for `ꞩ`).
 
-The repository as it stood at the first release is archived on Zenodo, citable as
-[doi:10.5281/zenodo.24732235](https://doi.org/10.5281/zenodo.24732235).
+The repository as it stood at the release of rev01 is archived on Zenodo, citable as
+[doi:10.5281/zenodo.25580225](https://doi.org/10.5281/zenodo.25580225); the first release stays
+citable as [doi:10.5281/zenodo.24732235](https://doi.org/10.5281/zenodo.24732235).
 
 ## Notes on the print
 
