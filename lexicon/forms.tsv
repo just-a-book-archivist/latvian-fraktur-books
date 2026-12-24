@@ -1,5 +1,5 @@
 form	volume	count
-a	1904-brigadere-spriditis	2
+a	1904-brigadere-spriditis	3
 a	1911-skalbe-latvju-dainu-izlase-iii	1
 a	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 a	1911-skalbe-pazemigas-dveseles	2
@@ -242,7 +242,7 @@ aiſ	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	28
 aiſ	1911-skalbe-pazemigas-dveseles	18
 aiſ	1911-skalbe-sirds-un-saule	3
 aiſ	1912-skalbe-sapni-un-teikas	15
-aiſ	1913-skalbe-ziemas-pasakas	53
+aiſ	1913-skalbe-ziemas-pasakas	54
 aiſ	1914-skalbe-kara-gleznas	17
 aiſ	1918-skalbe-kurzeme	10
 aiſ	1930-viksne-fasisms	6
@@ -294,6 +294,7 @@ aiſdegàs	1911-skalbe-pazemigas-dveseles	1
 aiſdegàs	1913-skalbe-ziemas-pasakas	2
 aiſdewa	1911-skalbe-pazemigas-dveseles	1
 aiſdewumus	1914-skalbe-kara-gleznas	1
+aiſdſelta	1904-brigadere-spriditis	1
 aiſdſeni	1904-brigadere-spriditis	1
 aiſdſiht	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 aiſdſihti	1914-skalbe-kara-gleznas	2
@@ -515,6 +516,7 @@ aiſſteepàs	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 aiſꞣehràs	1913-skalbe-ziemas-pasakas	1
 aiſꞣeras	1914-skalbe-kara-gleznas	1
 aiſꞥemteem	1914-skalbe-kara-gleznas	1
+aiſꞩaluꞩcha	1912-skalbe-sapni-un-teikas	1
 aiſꞩaluꞩe	1913-skalbe-ziemas-pasakas	1
 aiſꞩar	1930-viksne-fasisms	3
 aiſꞩardſiba	1913-skalbe-ziemas-pasakas	1
@@ -530,9 +532,8 @@ aiſꞩargu	1930-viksne-fasisms	4
 aiſꞩargus	1930-viksne-fasisms	4
 aiſꞩargà	1914-skalbe-kara-gleznas	1
 aiſꞩaules	1911-skalbe-pazemigas-dveseles	1
-aiſꞩaules	1913-skalbe-ziemas-pasakas	1
+aiſꞩaules	1913-skalbe-ziemas-pasakas	2
 aiſꞩaulê	1913-skalbe-ziemas-pasakas	1
-aiſꞩałuꞩcha	1912-skalbe-sapni-un-teikas	1
 aiſꞩchauj	1912-skalbe-sapni-un-teikas	1
 aiſꞩchaujas	1904-brigadere-spriditis	2
 aiſꞩchuhpo	1912-skalbe-sapni-un-teikas	2
@@ -571,7 +572,6 @@ aiſꞩuhtitu	1911-skalbe-latvju-dainu-izlase-iii	1
 aiſꞩweeſtajeem	1904-brigadere-spriditis	1
 aiſꞩwihduꞩchu	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 aiſꞩwilis	1904-brigadere-spriditis	1
-aiꞩdſelta	1904-brigadere-spriditis	1
 ak	1904-brigadere-spriditis	18
 ak	1911-skalbe-latvju-dainu-izlase-iii	2
 ak	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	2
@@ -646,7 +646,6 @@ aktos	1930-viksne-fasisms	1
 aktu	1930-viksne-fasisms	2
 akuratera	1914-skalbe-kara-gleznas	1
 akuratibu	1930-viksne-fasisms	1
-akꞩkauda	1913-skalbe-ziemas-pasakas	1
 al	1904-brigadere-spriditis	1
 al	1911-skalbe-pazemigas-dveseles	2
 al	1930-viksne-fasisms	1
@@ -729,6 +728,7 @@ anna	1914-skalbe-kara-gleznas	1
 annas	1904-brigadere-spriditis	1
 antimilitarà	1930-viksne-fasisms	1
 antwerpeni	1914-skalbe-kara-gleznas	1
+anꞩcha	1913-skalbe-ziemas-pasakas	1
 anꞩi	1913-skalbe-ziemas-pasakas	4
 anꞩim	1913-skalbe-ziemas-pasakas	2
 anꞩis	1913-skalbe-ziemas-pasakas	25
@@ -1151,7 +1151,7 @@ apſinaꞩees	1930-viksne-fasisms	1
 apſini	1930-viksne-fasisms	2
 apſinigajeem	1930-viksne-fasisms	4
 apſinigeem	1930-viksne-fasisms	5
-apſinigi	1930-viksne-fasisms	2
+apſinigi	1930-viksne-fasisms	3
 apſinigo	1930-viksne-fasisms	2
 apſinigs	1930-viksne-fasisms	2
 apſinigu	1930-viksne-fasisms	1
@@ -1283,7 +1283,6 @@ apꞩem	1914-skalbe-kara-gleznas	3
 apꞩes	1914-skalbe-kara-gleznas	1
 apꞩi	1914-skalbe-kara-gleznas	1
 apꞩildit	1913-skalbe-ziemas-pasakas	1
-apꞩinigi	1930-viksne-fasisms	1
 apꞩitê	1911-skalbe-latvju-dainu-izlase-iii	1
 apꞩka	1913-skalbe-ziemas-pasakas	1
 apꞩkaloꞩchu	1904-brigadere-spriditis	1
@@ -1294,6 +1293,7 @@ apꞩkatamees	1914-skalbe-kara-gleznas	1
 apꞩkatas	1904-brigadere-spriditis	3
 apꞩkatijees	1913-skalbe-ziemas-pasakas	1
 apꞩkatijàs	1918-skalbe-kurzeme	1
+apꞩkauda	1913-skalbe-ziemas-pasakas	1
 apꞩkreen	1914-skalbe-kara-gleznas	1
 apꞩkurbinat	1930-viksne-fasisms	1
 apꞩlahpeta	1914-skalbe-kara-gleznas	1
@@ -1573,7 +1573,7 @@ atklahts	1930-viksne-fasisms	2
 atklahtu	1930-viksne-fasisms	5
 atklahtâ	1930-viksne-fasisms	2
 atkleedſ	1914-skalbe-kara-gleznas	1
-atkopſees	1913-skalbe-ziemas-pasakas	1
+atkopꞩees	1913-skalbe-ziemas-pasakas	1
 atkratitees	1930-viksne-fasisms	1
 atkritumi	1930-viksne-fasisms	1
 atkuꞩuꞩcham	1904-brigadere-spriditis	1
@@ -1665,13 +1665,12 @@ atneꞩa	1918-skalbe-kurzeme	1
 atneꞩis	1914-skalbe-kara-gleznas	1
 atneꞩu	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 atneꞩuꞩchi	1914-skalbe-kara-gleznas	1
-atpakat	1913-skalbe-ziemas-pasakas	1
 atpakał	1904-brigadere-spriditis	10
 atpakał	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	5
 atpakał	1911-skalbe-pazemigas-dveseles	2
 atpakał	1911-skalbe-sirds-un-saule	1
 atpakał	1912-skalbe-sapni-un-teikas	1
-atpakał	1913-skalbe-ziemas-pasakas	19
+atpakał	1913-skalbe-ziemas-pasakas	20
 atpakał	1914-skalbe-kara-gleznas	1
 atpakał	1918-skalbe-kurzeme	3
 atpakał	1930-viksne-fasisms	2
@@ -1853,7 +1852,6 @@ atſihꞩchanàs	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 atſinuꞩe	1913-skalbe-ziemas-pasakas	1
 atſinuꞩi	1930-viksne-fasisms	1
 atſiꞥa	1918-skalbe-kurzeme	1
-atſpeeſtu	1912-skalbe-sapni-un-teikas	1
 atſtah	1914-skalbe-kara-gleznas	1
 atſtahdama	1914-skalbe-kara-gleznas	1
 atſtahdama	1918-skalbe-kurzeme	1
@@ -1931,7 +1929,6 @@ atꞩazijees	1913-skalbe-ziemas-pasakas	1
 atꞩazit	1911-skalbe-latvju-dainu-izlase-iii	1
 atꞩazitu	1911-skalbe-latvju-dainu-izlase-iii	1
 atꞩche	1904-brigadere-spriditis	2
-atꞩchkiràs	1904-brigadere-spriditis	1
 atꞩchꞣelta	1914-skalbe-kara-gleznas	1
 atꞩchꞣeltàs	1914-skalbe-kara-gleznas	1
 atꞩchꞣir	1911-skalbe-pazemigas-dveseles	1
@@ -1939,6 +1936,7 @@ atꞩchꞣir	1930-viksne-fasisms	2
 atꞩchꞣiriga	1930-viksne-fasisms	1
 atꞩchꞣirt	1911-skalbe-pazemigas-dveseles	1
 atꞩchꞣiru	1914-skalbe-kara-gleznas	1
+atꞩchꞣiràs	1904-brigadere-spriditis	1
 atꞩe	1930-viksne-fasisms	2
 atꞩedſa	1911-skalbe-pazemigas-dveseles	1
 atꞩedſu	1912-skalbe-sapni-un-teikas	1
@@ -1990,6 +1988,7 @@ atꞩpeeduꞩchees	1911-skalbe-pazemigas-dveseles	1
 atꞩpeeduꞩès	1913-skalbe-ziemas-pasakas	1
 atꞩpeeſchas	1914-skalbe-kara-gleznas	2
 atꞩpeeſdams	1914-skalbe-kara-gleznas	1
+atꞩpeeſtu	1912-skalbe-sapni-un-teikas	1
 atꞩperu	1914-skalbe-kara-gleznas	1
 atꞩpihd	1911-skalbe-latvju-dainu-izlase-iii	1
 atꞩpihd	1911-skalbe-pazemigas-dveseles	1
@@ -2166,6 +2165,7 @@ aukledama	1911-skalbe-latvju-dainu-izlase-iii	1
 aukli	1913-skalbe-ziemas-pasakas	1
 aukâ	1911-skalbe-sirds-un-saule	1
 aukſt	1911-skalbe-sirds-un-saule	1
+aukſta	1912-skalbe-sapni-un-teikas	1
 aukſtas	1904-brigadere-spriditis	1
 aukſtas	1913-skalbe-ziemas-pasakas	2
 aukſtaꞩinigi	1930-viksne-fasisms	1
@@ -2181,7 +2181,7 @@ aukſtuma	1911-skalbe-pazemigas-dveseles	1
 aukſtuma	1913-skalbe-ziemas-pasakas	1
 aukſtums	1912-skalbe-sapni-un-teikas	1
 aukſtumâ	1914-skalbe-kara-gleznas	1
-aukſtà	1912-skalbe-sapni-un-teikas	2
+aukſtà	1912-skalbe-sapni-un-teikas	1
 aukſtàs	1912-skalbe-sapni-un-teikas	1
 aukſtâ	1914-skalbe-kara-gleznas	3
 aukſtâs	1913-skalbe-ziemas-pasakas	2
@@ -2463,6 +2463,7 @@ aꞩu	1912-skalbe-sapni-un-teikas	1
 aꞩwabinats	1930-viksne-fasisms	1
 aꞩàràm	1914-skalbe-kara-gleznas	1
 aꞩàs	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
+aꞩꞩiſas	1913-skalbe-ziemas-pasakas	1
 b	1930-viksne-fasisms	1
 ba	1904-brigadere-spriditis	1
 ba	1913-skalbe-ziemas-pasakas	1
@@ -2697,7 +2698,7 @@ balta	1911-skalbe-latvju-dainu-izlase-iii	13
 balta	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	6
 balta	1911-skalbe-pazemigas-dveseles	1
 balta	1911-skalbe-sirds-un-saule	4
-balta	1912-skalbe-sapni-un-teikas	6
+balta	1912-skalbe-sapni-un-teikas	5
 balta	1913-skalbe-ziemas-pasakas	3
 balta	1914-skalbe-kara-gleznas	3
 balta	1918-skalbe-kurzeme	2
@@ -2774,7 +2775,7 @@ baltus	1912-skalbe-sapni-un-teikas	1
 baltà	1911-skalbe-latvju-dainu-izlase-iii	2
 baltà	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	3
 baltà	1911-skalbe-sirds-un-saule	1
-baltà	1912-skalbe-sapni-un-teikas	3
+baltà	1912-skalbe-sapni-un-teikas	4
 baltà	1913-skalbe-ziemas-pasakas	4
 baltà	1914-skalbe-kara-gleznas	1
 baltà	1918-skalbe-kurzeme	2
@@ -2804,7 +2805,7 @@ balu	1918-skalbe-kurzeme	1
 balſs	1904-brigadere-spriditis	1
 balſtu	1911-skalbe-latvju-dainu-izlase-iii	1
 balſtu	1930-viksne-fasisms	1
-balꞩi	1904-brigadere-spriditis	3
+balꞩi	1904-brigadere-spriditis	1
 balꞩi	1911-skalbe-latvju-dainu-izlase-iii	2
 balꞩi	1912-skalbe-sapni-un-teikas	2
 balꞩi	1913-skalbe-ziemas-pasakas	1
@@ -2826,6 +2827,7 @@ balꞩs	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	3
 balꞩs	1913-skalbe-ziemas-pasakas	3
 balꞩs	1914-skalbe-kara-gleznas	1
 balꞩs	1930-viksne-fasisms	2
+balꞩî	1904-brigadere-spriditis	2
 balꞩî	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 balꞩî	1914-skalbe-kara-gleznas	1
 bam	1911-skalbe-pazemigas-dveseles	1
@@ -3827,8 +3829,8 @@ burwja	1912-skalbe-sapni-un-teikas	1
 burſchijiꞩkee	1930-viksne-fasisms	1
 burſchu	1930-viksne-fasisms	14
 burſchuaſi	1930-viksne-fasisms	2
-burſchuaſija	1930-viksne-fasisms	78
-burſchuaſijai	1930-viksne-fasisms	8
+burſchuaſija	1930-viksne-fasisms	77
+burſchuaſijai	1930-viksne-fasisms	9
 burſchuaſijas	1930-viksne-fasisms	78
 burſchuaſiju	1930-viksne-fasisms	12
 burſchujeem	1930-viksne-fasisms	4
@@ -4237,8 +4239,7 @@ daugaweeti	1911-skalbe-latvju-dainu-izlase-iii	1
 daugawgrihwas	1930-viksne-fasisms	1
 daugawiꞥu	1912-skalbe-sapni-un-teikas	2
 daugawmalâ	1914-skalbe-kara-gleznas	1
-daugawpills	1930-viksne-fasisms	1
-daugawpils	1930-viksne-fasisms	1
+daugawpils	1930-viksne-fasisms	2
 daugawpilî	1930-viksne-fasisms	2
 daugawu	1913-skalbe-ziemas-pasakas	3
 daugawwilni	1911-skalbe-sirds-un-saule	1
@@ -4266,13 +4267,13 @@ dała	1930-viksne-fasisms	4
 dałai	1914-skalbe-kara-gleznas	2
 dałam	1904-brigadere-spriditis	1
 dałam	1930-viksne-fasisms	3
-dałas	1930-viksne-fasisms	14
+dałas	1930-viksne-fasisms	13
 dałeji	1930-viksne-fasisms	1
 dału	1904-brigadere-spriditis	1
 dału	1913-skalbe-ziemas-pasakas	1
 dału	1914-skalbe-kara-gleznas	2
 dału	1930-viksne-fasisms	5
-dałâs	1930-viksne-fasisms	5
+dałâs	1930-viksne-fasisms	6
 daſch	1913-skalbe-ziemas-pasakas	1
 daſcha	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 daſcha	1913-skalbe-ziemas-pasakas	2
@@ -4714,7 +4715,7 @@ dibenâ	1912-skalbe-sapni-un-teikas	1
 dibenâ	1913-skalbe-ziemas-pasakas	5
 dibenâ	1918-skalbe-kurzeme	2
 dibenâi	1911-skalbe-latvju-dainu-izlase-iii	1
-dibenꞥâ	1904-brigadere-spriditis	1
+dibeꞥâ	1904-brigadere-spriditis	1
 dibina	1913-skalbe-ziemas-pasakas	1
 dibinajis	1911-skalbe-pazemigas-dveseles	1
 dibinat	1930-viksne-fasisms	2
@@ -5449,7 +5450,6 @@ dſeeſmas	1914-skalbe-kara-gleznas	1
 dſeeſt	1911-skalbe-sirds-un-saule	1
 dſeeſtoꞩcha	1913-skalbe-ziemas-pasakas	1
 dſeeſtoꞩchàm	1911-skalbe-pazemigas-dveseles	1
-dſeeſꞩmu	1913-skalbe-ziemas-pasakas	1
 dſeeꞩma	1911-skalbe-latvju-dainu-izlase-iii	1
 dſeeꞩma	1911-skalbe-sirds-un-saule	1
 dſeeꞩma	1914-skalbe-kara-gleznas	1
@@ -5475,7 +5475,7 @@ dſeeꞩmu	1911-skalbe-latvju-dainu-izlase-iii	8
 dſeeꞩmu	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 dſeeꞩmu	1911-skalbe-pazemigas-dveseles	3
 dſeeꞩmu	1911-skalbe-sirds-un-saule	3
-dſeeꞩmu	1913-skalbe-ziemas-pasakas	3
+dſeeꞩmu	1913-skalbe-ziemas-pasakas	4
 dſeeꞩmu	1914-skalbe-kara-gleznas	1
 dſeeꞩmâ	1904-brigadere-spriditis	1
 dſeeꞩmâ	1911-skalbe-pazemigas-dveseles	1
@@ -6867,7 +6867,6 @@ enerꞡiꞩku	1914-skalbe-kara-gleznas	1
 engelꞩa	1930-viksne-fasisms	1
 engelꞩs	1930-viksne-fasisms	7
 epiſodes	1930-viksne-fasisms	1
-erunzis	1912-skalbe-sapni-un-teikas	1
 es	1904-brigadere-spriditis	173
 es	1911-skalbe-latvju-dainu-izlase-iii	143
 es	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	133
@@ -7066,7 +7065,6 @@ fukꞩija	1918-skalbe-kurzeme	1
 fukꞩiju	1914-skalbe-kara-gleznas	1
 g	1914-skalbe-kara-gleznas	1
 g	1930-viksne-fasisms	19
-g.g	1930-viksne-fasisms	1
 ga	1913-skalbe-ziemas-pasakas	1
 ga	1918-skalbe-kurzeme	2
 ga	1930-viksne-fasisms	4
@@ -7520,7 +7518,7 @@ galâ	1918-skalbe-kurzeme	1
 galâ	1930-viksne-fasisms	1
 gam	1930-viksne-fasisms	1
 gami	1930-viksne-fasisms	1
-gan	1904-brigadere-spriditis	63
+gan	1904-brigadere-spriditis	65
 gan	1911-skalbe-latvju-dainu-izlase-iii	10
 gan	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	6
 gan	1911-skalbe-pazemigas-dveseles	8
@@ -8002,7 +8000,7 @@ grauſch	1914-skalbe-kara-gleznas	1
 grauꞩchana	1930-viksne-fasisms	1
 grawa	1914-skalbe-kara-gleznas	1
 grawai	1914-skalbe-kara-gleznas	1
-grawam	1912-skalbe-sapni-un-teikas	2
+grawam	1912-skalbe-sapni-un-teikas	1
 graſni	1911-skalbe-latvju-dainu-izlase-iii	1
 graſnu	1911-skalbe-latvju-dainu-izlase-iii	1
 graꞩcheem	1930-viksne-fasisms	1
@@ -8157,7 +8155,7 @@ gribi	1913-skalbe-ziemas-pasakas	3
 gribot	1904-brigadere-spriditis	1
 gribot	1911-skalbe-pazemigas-dveseles	1
 gribot	1913-skalbe-ziemas-pasakas	4
-gribu	1904-brigadere-spriditis	4
+gribu	1904-brigadere-spriditis	5
 gribu	1911-skalbe-latvju-dainu-izlase-iii	2
 gribu	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	3
 gribu	1913-skalbe-ziemas-pasakas	5
@@ -8169,7 +8167,6 @@ grihdas	1912-skalbe-sapni-un-teikas	1
 grihdas	1913-skalbe-ziemas-pasakas	1
 grihdu	1913-skalbe-ziemas-pasakas	1
 grihdꞩegu	1914-skalbe-kara-gleznas	1
-grihu	1904-brigadere-spriditis	1
 grihłodamees	1913-skalbe-ziemas-pasakas	2
 grihłotees	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 grima	1911-skalbe-latvju-dainu-izlase-iii	1
@@ -8322,7 +8319,6 @@ guli	1913-skalbe-ziemas-pasakas	1
 guli	1914-skalbe-kara-gleznas	1
 gulits	1911-skalbe-pazemigas-dveseles	1
 guliꞥu	1904-brigadere-spriditis	1
-gulot	1904-brigadere-spriditis	1
 guloꞩchà	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	2
 gulta	1913-skalbe-ziemas-pasakas	1
 gultai	1914-skalbe-kara-gleznas	1
@@ -8379,6 +8375,7 @@ gułamiſtaba	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	2
 gułamkambari	1911-skalbe-pazemigas-dveseles	1
 gułas	1904-brigadere-spriditis	1
 gułat	1913-skalbe-ziemas-pasakas	1
+gułot	1904-brigadere-spriditis	1
 gułot	1914-skalbe-kara-gleznas	2
 gułu	1911-skalbe-latvju-dainu-izlase-iii	1
 gułu	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
@@ -8386,6 +8383,7 @@ gułus	1914-skalbe-kara-gleznas	1
 gułôs	1913-skalbe-ziemas-pasakas	1
 guꞩchi	1914-skalbe-kara-gleznas	1
 gà	1930-viksne-fasisms	1
+gꞧawam	1912-skalbe-sapni-un-teikas	1
 gꞧawâ	1913-skalbe-ziemas-pasakas	1
 gꞧuhta	1911-skalbe-latvju-dainu-izlase-iii	1
 gꞧuhta	1911-skalbe-sirds-un-saule	1
@@ -8735,8 +8733,8 @@ iſbrukuꞩchi	1912-skalbe-sapni-un-teikas	1
 iſbrukuꞩchà	1911-skalbe-pazemigas-dveseles	1
 iſbuſchinateem	1914-skalbe-kara-gleznas	1
 iſdabon	1904-brigadere-spriditis	1
-iſdahlà	1904-brigadere-spriditis	1
 iſdahwajis	1913-skalbe-ziemas-pasakas	1
+iſdahłà	1904-brigadere-spriditis	1
 iſdala	1914-skalbe-kara-gleznas	1
 iſdalamàs	1914-skalbe-kara-gleznas	1
 iſdalidama	1913-skalbe-ziemas-pasakas	1
@@ -9046,7 +9044,6 @@ iſmiris	1904-brigadere-spriditis	3
 iſmirkuꞩchi	1911-skalbe-latvju-dainu-izlase-iii	1
 iſmirkuꞩi	1911-skalbe-latvju-dainu-izlase-iii	1
 iſmiꞩis	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	2
-iſmiꞩis	1912-skalbe-sapni-un-teikas	1
 iſmiꞩis	1914-skalbe-kara-gleznas	1
 iſmiꞩuma	1914-skalbe-kara-gleznas	1
 iſmiꞩums	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	2
@@ -9060,6 +9057,7 @@ iſmiꞩuꞩchi	1914-skalbe-kara-gleznas	1
 iſmiꞩuꞩcho	1914-skalbe-kara-gleznas	1
 iſmiꞩuꞩchos	1914-skalbe-kara-gleznas	1
 iſmiꞩuꞩchu	1913-skalbe-ziemas-pasakas	1
+iſmiꞩìs	1912-skalbe-sapni-un-teikas	1
 iſmozits	1911-skalbe-pazemigas-dveseles	1
 iſmozitàs	1913-skalbe-ziemas-pasakas	1
 iſmoziꞩi	1904-brigadere-spriditis	1
@@ -9480,6 +9478,7 @@ iſꞩmeeklâ	1911-skalbe-sirds-un-saule	1
 iſꞩmehjees	1904-brigadere-spriditis	1
 iſꞩmehlis	1904-brigadere-spriditis	1
 iſꞩmej	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
+iſꞩneedſ	1930-viksne-fasisms	1
 iſꞩneegs	1930-viksne-fasisms	1
 iſꞩneegꞩchana	1930-viksne-fasisms	1
 iſꞩolija	1911-skalbe-latvju-dainu-izlase-iii	1
@@ -9510,7 +9509,7 @@ iſꞩwaidija	1911-skalbe-pazemigas-dveseles	1
 iſꞩwaidijuꞩe	1914-skalbe-kara-gleznas	1
 iſꞩwaiditu	1914-skalbe-kara-gleznas	1
 iſꞩweeſts	1914-skalbe-kara-gleznas	1
-iſꞩꞥeedſ	1930-viksne-fasisms	3
+iſꞩꞥeedſ	1930-viksne-fasisms	2
 iꞩſiſta	1914-skalbe-kara-gleznas	1
 j	1911-skalbe-latvju-dainu-izlase-iii	4
 j	1912-skalbe-sapni-un-teikas	1
@@ -10153,11 +10152,12 @@ jâs	1914-skalbe-kara-gleznas	1
 k	1911-skalbe-latvju-dainu-izlase-iii	1
 k	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 k	1930-viksne-fasisms	2
-ka	1904-brigadere-spriditis	8
+ka	1904-brigadere-spriditis	16
 ka	1911-skalbe-latvju-dainu-izlase-iii	7
 ka	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	43
 ka	1911-skalbe-pazemigas-dveseles	64
 ka	1911-skalbe-sirds-un-saule	3
+ka	1912-skalbe-sapni-un-teikas	3
 ka	1913-skalbe-ziemas-pasakas	108
 ka	1914-skalbe-kara-gleznas	21
 ka	1918-skalbe-kurzeme	31
@@ -10194,7 +10194,7 @@ kafija	1914-skalbe-kara-gleznas	1
 kafijas	1914-skalbe-kara-gleznas	2
 kah	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 kah	1913-skalbe-ziemas-pasakas	2
-kahda	1904-brigadere-spriditis	7
+kahda	1904-brigadere-spriditis	6
 kahda	1911-skalbe-latvju-dainu-izlase-iii	2
 kahda	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 kahda	1911-skalbe-pazemigas-dveseles	12
@@ -10249,7 +10249,6 @@ kahdu	1918-skalbe-kurzeme	6
 kahdu	1930-viksne-fasisms	9
 kahdus	1904-brigadere-spriditis	1
 kahdus	1911-skalbe-pazemigas-dveseles	1
-kahdus	1913-skalbe-ziemas-pasakas	1
 kahdàm	1904-brigadere-spriditis	1
 kahdàm	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 kahdàm	1911-skalbe-pazemigas-dveseles	2
@@ -10443,7 +10442,6 @@ kaitinat	1911-skalbe-latvju-dainu-izlase-iii	1
 kaitini	1904-brigadere-spriditis	1
 kaiwu	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 kaiſerlingu	1930-viksne-fasisms	1
-kaiꞣitis	1913-skalbe-ziemas-pasakas	1
 kaiꞩa	1911-skalbe-sirds-un-saule	1
 kaiꞩa	1912-skalbe-sapni-un-teikas	2
 kaiꞩa	1914-skalbe-kara-gleznas	1
@@ -10454,11 +10452,11 @@ kaiꞩija	1918-skalbe-kurzeme	1
 kaiꞩijuꞩchas	1914-skalbe-kara-gleznas	1
 kaiꞩijuꞩchi	1914-skalbe-kara-gleznas	1
 kaiꞩijàs	1914-skalbe-kara-gleznas	1
-kaiꞩis	1912-skalbe-sapni-un-teikas	1
 kaiꞩiꞩchana	1930-viksne-fasisms	1
 kaiꞩli	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 kaiꞩlibâ	1914-skalbe-kara-gleznas	1
 kaiꞩligi	1911-skalbe-pazemigas-dveseles	1
+kaiꞩìs	1912-skalbe-sapni-un-teikas	1
 kajàs	1914-skalbe-kara-gleznas	1
 kak	1930-viksne-fasisms	1
 kakla	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
@@ -10568,7 +10566,7 @@ kalpiꞥa	1911-skalbe-latvju-dainu-izlase-iii	1
 kalpiꞥam	1911-skalbe-latvju-dainu-izlase-iii	1
 kalpiꞥꞩch	1911-skalbe-latvju-dainu-izlase-iii	1
 kalpoja	1911-skalbe-pazemigas-dveseles	1
-kalpone	1904-brigadere-spriditis	23
+kalpone	1904-brigadere-spriditis	24
 kalpone	1913-skalbe-ziemas-pasakas	1
 kalponi	1904-brigadere-spriditis	4
 kalpot	1914-skalbe-kara-gleznas	1
@@ -10961,6 +10959,7 @@ kauls	1914-skalbe-kara-gleznas	1
 kaulu	1914-skalbe-kara-gleznas	1
 kaulus	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 kaulôs	1904-brigadere-spriditis	1
+kauna	1904-brigadere-spriditis	1
 kauna	1913-skalbe-ziemas-pasakas	3
 kaunas	1911-skalbe-pazemigas-dveseles	1
 kaunas	1918-skalbe-kurzeme	1
@@ -11066,7 +11065,7 @@ kaꞣis	1913-skalbe-ziemas-pasakas	5
 kaꞣit	1913-skalbe-ziemas-pasakas	1
 kaꞣiti	1913-skalbe-ziemas-pasakas	5
 kaꞣitim	1913-skalbe-ziemas-pasakas	7
-kaꞣitis	1913-skalbe-ziemas-pasakas	21
+kaꞣitis	1913-skalbe-ziemas-pasakas	22
 kaꞣits	1911-skalbe-pazemigas-dveseles	1
 kaꞣiꞩcha	1913-skalbe-ziemas-pasakas	4
 kaꞣu	1913-skalbe-ziemas-pasakas	1
@@ -11096,7 +11095,6 @@ kaꞧâ	1914-skalbe-kara-gleznas	3
 kaꞧꞩch	1911-skalbe-pazemigas-dveseles	1
 kaꞧꞩch	1914-skalbe-kara-gleznas	7
 kaꞩes	1914-skalbe-kara-gleznas	1
-ke	1904-brigadere-spriditis	1
 kee	1930-viksne-fasisms	1
 keem	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 keem	1911-skalbe-pazemigas-dveseles	1
@@ -11382,7 +11380,7 @@ knik	1913-skalbe-ziemas-pasakas	1
 knipi	1904-brigadere-spriditis	7
 kniſt	1913-skalbe-ziemas-pasakas	1
 kniꞩli	1904-brigadere-spriditis	1
-ko	1904-brigadere-spriditis	98
+ko	1904-brigadere-spriditis	97
 ko	1911-skalbe-latvju-dainu-izlase-iii	12
 ko	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	25
 ko	1911-skalbe-pazemigas-dveseles	36
@@ -11878,10 +11876,11 @@ kruhtiꞥâs	1911-skalbe-latvju-dainu-izlase-iii	1
 kruhts	1911-skalbe-sirds-un-saule	4
 kruhts	1912-skalbe-sapni-un-teikas	6
 kruhts	1913-skalbe-ziemas-pasakas	1
+kruhtìs	1912-skalbe-sapni-un-teikas	1
 kruhtîs	1904-brigadere-spriditis	1
 kruhtîs	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 kruhtîs	1911-skalbe-pazemigas-dveseles	1
-kruhtîs	1912-skalbe-sapni-un-teikas	2
+kruhtîs	1912-skalbe-sapni-un-teikas	1
 kruhtîs	1913-skalbe-ziemas-pasakas	3
 kruhſe	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 kruhſe	1912-skalbe-sapni-un-teikas	1
@@ -11948,7 +11947,6 @@ kubula	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 kubula	1911-skalbe-pazemigas-dveseles	1
 kubulâ	1911-skalbe-latvju-dainu-izlase-iii	1
 kuh	1914-skalbe-kara-gleznas	1
-kuhguma	1904-brigadere-spriditis	1
 kuhko	1904-brigadere-spriditis	1
 kuhkoja	1913-skalbe-ziemas-pasakas	1
 kuhkos	1914-skalbe-kara-gleznas	1
@@ -12120,7 +12118,7 @@ kur	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	18
 kur	1911-skalbe-pazemigas-dveseles	27
 kur	1911-skalbe-sirds-un-saule	10
 kur	1912-skalbe-sapni-un-teikas	53
-kur	1913-skalbe-ziemas-pasakas	80
+kur	1913-skalbe-ziemas-pasakas	79
 kur	1914-skalbe-kara-gleznas	26
 kur	1918-skalbe-kurzeme	15
 kur	1930-viksne-fasisms	5
@@ -12314,7 +12312,6 @@ kuꞩchas	1904-brigadere-spriditis	1
 kuꞩche	1914-skalbe-kara-gleznas	1
 kuꞩchi	1913-skalbe-ziemas-pasakas	1
 kuꞩchi	1930-viksne-fasisms	1
-kweblojoꞩcham	1904-brigadere-spriditis	1
 kweekꞩchana	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 kweekꞩchanâ	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 kweezeens	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
@@ -12329,6 +12326,7 @@ kwehles	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 kwehlo	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 kwehloja	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	2
 kwehloja	1913-skalbe-ziemas-pasakas	1
+kwehlojoꞩcham	1904-brigadere-spriditis	1
 kwehlojoꞩchi	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 kwehloꞩchas	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 kwehloꞩchu	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
@@ -12338,12 +12336,12 @@ kwehpi	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 kwehpus	1914-skalbe-kara-gleznas	1
 kwehpuꞩchàs	1913-skalbe-ziemas-pasakas	1
 kwerpli	1904-brigadere-spriditis	1
-kà	1904-brigadere-spriditis	158
+kà	1904-brigadere-spriditis	150
 kà	1911-skalbe-latvju-dainu-izlase-iii	55
 kà	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	120
 kà	1911-skalbe-pazemigas-dveseles	139
 kà	1911-skalbe-sirds-un-saule	43
-kà	1912-skalbe-sapni-un-teikas	122
+kà	1912-skalbe-sapni-un-teikas	119
 kà	1913-skalbe-ziemas-pasakas	227
 kà	1914-skalbe-kara-gleznas	37
 kà	1918-skalbe-kurzeme	34
@@ -12425,7 +12423,7 @@ labdaribas	1914-skalbe-kara-gleznas	1
 labdaris	1914-skalbe-kara-gleznas	1
 labdeen	1904-brigadere-spriditis	1
 labdeen	1918-skalbe-kurzeme	2
-labdeenas	1904-brigadere-spriditis	1
+labdeenas	1904-brigadere-spriditis	2
 labdeenas	1912-skalbe-sapni-un-teikas	1
 labdeenu	1914-skalbe-kara-gleznas	1
 labdſimtiba	1914-skalbe-kara-gleznas	2
@@ -12448,7 +12446,7 @@ labo	1914-skalbe-kara-gleznas	1
 labpraht	1911-skalbe-pazemigas-dveseles	2
 labpraht	1912-skalbe-sapni-un-teikas	1
 labpraht	1914-skalbe-kara-gleznas	1
-labs	1904-brigadere-spriditis	11
+labs	1904-brigadere-spriditis	12
 labs	1912-skalbe-sapni-un-teikas	1
 labs	1913-skalbe-ziemas-pasakas	3
 labs	1918-skalbe-kurzeme	1
@@ -12488,7 +12486,6 @@ labꞩirdigà	1913-skalbe-ziemas-pasakas	1
 lah	1914-skalbe-kara-gleznas	1
 lahde	1914-skalbe-kara-gleznas	1
 lahdedamees	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
-lahdeenas	1904-brigadere-spriditis	1
 lahdeja	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 lahdejàs	1911-skalbe-pazemigas-dveseles	1
 lahdem	1911-skalbe-pazemigas-dveseles	2
@@ -12512,7 +12509,6 @@ lahpſtam	1914-skalbe-kara-gleznas	1
 lahpſtas	1914-skalbe-kara-gleznas	4
 lahpſtiꞥu	1914-skalbe-kara-gleznas	1
 lahpſtu	1904-brigadere-spriditis	5
-lahs	1904-brigadere-spriditis	1
 lahtꞩch	1904-brigadere-spriditis	2
 lahtꞩchahdu	1914-skalbe-kara-gleznas	1
 lahtꞩcheem	1911-skalbe-sirds-un-saule	1
@@ -13348,6 +13344,7 @@ lehkdams	1904-brigadere-spriditis	1
 lehkme	1913-skalbe-ziemas-pasakas	1
 lehks	1911-skalbe-pazemigas-dveseles	1
 lehktu	1911-skalbe-latvju-dainu-izlase-iii	1
+lehkà	1904-brigadere-spriditis	1
 lehmumiꞥu	1911-skalbe-latvju-dainu-izlase-iii	1
 lehna	1911-skalbe-pazemigas-dveseles	1
 lehna	1911-skalbe-sirds-un-saule	1
@@ -13409,7 +13406,6 @@ lehſno	1914-skalbe-kara-gleznas	1
 lehſnos	1914-skalbe-kara-gleznas	1
 lehſnà	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 lehſnà	1911-skalbe-sirds-un-saule	1
-lehꞣà	1904-brigadere-spriditis	1
 leiteetes	1918-skalbe-kurzeme	1
 leitenants	1930-viksne-fasisms	1
 leitenantu	1930-viksne-fasisms	1
@@ -13866,7 +13862,7 @@ lodſê	1914-skalbe-kara-gleznas	1
 loga	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	2
 loga	1911-skalbe-pazemigas-dveseles	1
 loga	1911-skalbe-sirds-un-saule	1
-loga	1912-skalbe-sapni-un-teikas	10
+loga	1912-skalbe-sapni-un-teikas	9
 loga	1913-skalbe-ziemas-pasakas	9
 loga	1914-skalbe-kara-gleznas	4
 loga	1918-skalbe-kurzeme	3
@@ -13900,7 +13896,7 @@ logu	1918-skalbe-kurzeme	3
 logus	1913-skalbe-ziemas-pasakas	1
 logâ	1911-skalbe-pazemigas-dveseles	3
 logâ	1911-skalbe-sirds-un-saule	1
-logâ	1912-skalbe-sapni-un-teikas	3
+logâ	1912-skalbe-sapni-un-teikas	4
 logâ	1913-skalbe-ziemas-pasakas	7
 logâ	1914-skalbe-kara-gleznas	1
 logôs	1913-skalbe-ziemas-pasakas	2
@@ -13910,7 +13906,7 @@ lok	1911-skalbe-pazemigas-dveseles	1
 lok	1911-skalbe-sirds-un-saule	1
 loka	1911-skalbe-latvju-dainu-izlase-iii	3
 loka	1911-skalbe-pazemigas-dveseles	1
-loka	1912-skalbe-sapni-un-teikas	5
+loka	1912-skalbe-sapni-un-teikas	4
 lokanais	1914-skalbe-kara-gleznas	1
 lokani	1911-skalbe-pazemigas-dveseles	1
 lokano	1914-skalbe-kara-gleznas	1
@@ -13929,6 +13925,7 @@ loku	1911-skalbe-latvju-dainu-izlase-iii	1
 loku	1911-skalbe-pazemigas-dveseles	1
 loku	1911-skalbe-sirds-un-saule	1
 lokâ	1911-skalbe-sirds-un-saule	1
+lokâ	1912-skalbe-sapni-un-teikas	1
 lokâ	1914-skalbe-kara-gleznas	1
 loma	1930-viksne-fasisms	3
 lomas	1912-skalbe-sapni-un-teikas	1
@@ -14659,7 +14656,7 @@ manî	1912-skalbe-sapni-un-teikas	1
 manî	1914-skalbe-kara-gleznas	1
 manôs	1904-brigadere-spriditis	2
 manꞩchetes	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	2
-maoſtatees	1904-brigadere-spriditis	2
+maoſtatees	1904-brigadere-spriditis	1
 marijas	1911-skalbe-latvju-dainu-izlase-iii	1
 marijas	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 marijas	1912-skalbe-sapni-un-teikas	1
@@ -14925,7 +14922,7 @@ meegâ	1911-skalbe-pazemigas-dveseles	1
 meegâ	1912-skalbe-sapni-un-teikas	2
 meegâ	1913-skalbe-ziemas-pasakas	2
 meelaſta	1913-skalbe-ziemas-pasakas	1
-meelaſtiꞥſch	1912-skalbe-sapni-un-teikas	1
+meelaſtiꞥꞩch	1912-skalbe-sapni-un-teikas	1
 meelaſts	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 meelaſts	1914-skalbe-kara-gleznas	1
 meelaſtâ	1914-skalbe-kara-gleznas	1
@@ -15079,7 +15076,7 @@ mehneꞩs	1913-skalbe-ziemas-pasakas	4
 mehneꞩsſtaru	1912-skalbe-sapni-un-teikas	1
 mehneꞩî	1911-skalbe-pazemigas-dveseles	1
 mehneꞩî	1913-skalbe-ziemas-pasakas	1
-mehneꞩî	1930-viksne-fasisms	4
+mehneꞩî	1930-viksne-fasisms	5
 mehr	1911-skalbe-pazemigas-dveseles	2
 mehra	1911-skalbe-pazemigas-dveseles	1
 mehra	1914-skalbe-kara-gleznas	1
@@ -15115,6 +15112,7 @@ mehs	1930-viksne-fasisms	14
 mehtadama	1911-skalbe-latvju-dainu-izlase-iii	1
 mehtaja	1913-skalbe-ziemas-pasakas	1
 mehtajas	1914-skalbe-kara-gleznas	2
+mehteli	1904-brigadere-spriditis	1
 mehteli	1913-skalbe-ziemas-pasakas	3
 mehteli	1918-skalbe-kurzeme	1
 mehtelim	1914-skalbe-kara-gleznas	1
@@ -15126,7 +15124,7 @@ mehtelits	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	2
 mehteliꞩcha	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 mehteliꞩchos	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 mehtels	1914-skalbe-kara-gleznas	1
-mehtelî	1904-brigadere-spriditis	5
+mehtelî	1904-brigadere-spriditis	4
 mehtelî	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 mehtelî	1914-skalbe-kara-gleznas	2
 mehtelî	1918-skalbe-kurzeme	1
@@ -15135,9 +15133,9 @@ mehteła	1913-skalbe-ziemas-pasakas	1
 mehtełeem	1911-skalbe-pazemigas-dveseles	1
 mehtełeem	1914-skalbe-kara-gleznas	1
 mehtełi	1914-skalbe-kara-gleznas	1
-mehtełos	1904-brigadere-spriditis	1
 mehtełos	1911-skalbe-pazemigas-dveseles	1
 mehtełus	1914-skalbe-kara-gleznas	1
+mehtełôs	1904-brigadere-spriditis	1
 mehtras	1912-skalbe-sapni-un-teikas	1
 mehłi-peleko	1914-skalbe-kara-gleznas	1
 mehłu	1911-skalbe-latvju-dainu-izlase-iii	1
@@ -15828,7 +15826,7 @@ moſtas	1904-brigadere-spriditis	1
 moſtas	1911-skalbe-sirds-un-saule	2
 moſtas	1912-skalbe-sapni-un-teikas	1
 moſtas	1914-skalbe-kara-gleznas	1
-moſtatees	1904-brigadere-spriditis	3
+moſtatees	1904-brigadere-spriditis	4
 moſtatees	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	2
 moſtees	1914-skalbe-kara-gleznas	1
 moſtàs	1904-brigadere-spriditis	1
@@ -16182,14 +16180,13 @@ nakti	1911-skalbe-latvju-dainu-izlase-iii	2
 nakti	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 nakti	1911-skalbe-pazemigas-dveseles	3
 nakti	1911-skalbe-sirds-un-saule	1
-nakti	1912-skalbe-sapni-un-teikas	11
+nakti	1912-skalbe-sapni-un-teikas	9
 nakti	1913-skalbe-ziemas-pasakas	15
 nakti	1914-skalbe-kara-gleznas	9
 nakti	1918-skalbe-kurzeme	1
-naktiii	1904-brigadere-spriditis	1
 naktij	1911-skalbe-pazemigas-dveseles	1
 naktij	1913-skalbe-ziemas-pasakas	1
-naktim	1904-brigadere-spriditis	1
+naktim	1904-brigadere-spriditis	2
 naktis	1904-brigadere-spriditis	1
 naktis	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	6
 naktis	1911-skalbe-pazemigas-dveseles	1
@@ -16208,7 +16205,7 @@ naktî	1911-skalbe-latvju-dainu-izlase-iii	1
 naktî	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	2
 naktî	1911-skalbe-pazemigas-dveseles	4
 naktî	1911-skalbe-sirds-un-saule	2
-naktî	1912-skalbe-sapni-un-teikas	2
+naktî	1912-skalbe-sapni-un-teikas	4
 naktî	1913-skalbe-ziemas-pasakas	3
 naktî	1914-skalbe-kara-gleznas	4
 naktî	1918-skalbe-kurzeme	1
@@ -16322,7 +16319,7 @@ naſtu	1911-skalbe-pazemigas-dveseles	4
 naſtu	1911-skalbe-sirds-un-saule	2
 naſtu	1913-skalbe-ziemas-pasakas	1
 naſtu	1930-viksne-fasisms	2
-ne	1904-brigadere-spriditis	50
+ne	1904-brigadere-spriditis	49
 ne	1911-skalbe-latvju-dainu-izlase-iii	53
 ne	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	30
 ne	1911-skalbe-pazemigas-dveseles	34
@@ -16382,7 +16379,7 @@ neatminet	1904-brigadere-spriditis	1
 neatmineꞩchu	1904-brigadere-spriditis	1
 neatmini	1913-skalbe-ziemas-pasakas	1
 neatminu	1914-skalbe-kara-gleznas	1
-neatminês	1904-brigadere-spriditis	1
+neatminès	1904-brigadere-spriditis	1
 neatnahk	1911-skalbe-sirds-un-saule	1
 neatrada	1913-skalbe-ziemas-pasakas	4
 neatradiꞩeet	1930-viksne-fasisms	1
@@ -16554,7 +16551,6 @@ needrites	1911-skalbe-latvju-dainu-izlase-iii	1
 needru	1911-skalbe-latvju-dainu-izlase-iii	1
 needrâs	1912-skalbe-sapni-un-teikas	1
 needrâs	1913-skalbe-ziemas-pasakas	1
-needſ	1904-brigadere-spriditis	1
 neee	1911-skalbe-pazemigas-dveseles	1
 neeebira	1911-skalbe-latvju-dainu-izlase-iii	2
 neeedama	1911-skalbe-latvju-dainu-izlase-iii	1
@@ -16850,10 +16846,9 @@ nekà	1913-skalbe-ziemas-pasakas	2
 nekà	1914-skalbe-kara-gleznas	1
 nekà	1918-skalbe-kurzeme	1
 nekà	1930-viksne-fasisms	2
-nelabais	1904-brigadere-spriditis	12
+nelabais	1904-brigadere-spriditis	16
 nelabo	1904-brigadere-spriditis	2
 nelaboꞩchotees	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
-nelahais	1904-brigadere-spriditis	4
 nelahdiku	1904-brigadere-spriditis	1
 nelaid	1904-brigadere-spriditis	2
 nelaida	1913-skalbe-ziemas-pasakas	2
@@ -16975,7 +16970,7 @@ nemeerâ	1904-brigadere-spriditis	1
 nemeerâ	1911-skalbe-pazemigas-dveseles	1
 nemeerâ	1930-viksne-fasisms	1
 nemekleja	1913-skalbe-ziemas-pasakas	1
-nemeklê	1904-brigadere-spriditis	1
+nemeklè	1904-brigadere-spriditis	1
 nemelo	1914-skalbe-kara-gleznas	1
 nemihl	1911-skalbe-latvju-dainu-izlase-iii	2
 nemihligas	1913-skalbe-ziemas-pasakas	1
@@ -17670,7 +17665,7 @@ niꞩchkàm	1911-skalbe-pazemigas-dveseles	1
 niꞩkai	1911-skalbe-pazemigas-dveseles	1
 niꞩkeem	1930-viksne-fasisms	1
 niꞩkus	1930-viksne-fasisms	1
-no	1904-brigadere-spriditis	80
+no	1904-brigadere-spriditis	81
 no	1911-skalbe-latvju-dainu-izlase-iii	19
 no	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	85
 no	1911-skalbe-pazemigas-dveseles	94
@@ -17715,11 +17710,11 @@ nobijàs	1918-skalbe-kurzeme	1
 nobira	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 nobirdinaja	1913-skalbe-ziemas-pasakas	2
 nobirdinat	1912-skalbe-sapni-un-teikas	1
-nobiruſe	1913-skalbe-ziemas-pasakas	1
 nobiruꞩchas	1913-skalbe-ziemas-pasakas	1
 nobiruꞩchi	1914-skalbe-kara-gleznas	1
 nobiruꞩchàm	1911-skalbe-sirds-un-saule	1
 nobiruꞩchàm	1914-skalbe-kara-gleznas	1
+nobiruꞩe	1913-skalbe-ziemas-pasakas	1
 nobirſt	1912-skalbe-sapni-un-teikas	2
 nobirſt	1914-skalbe-kara-gleznas	1
 nobraukt	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
@@ -18440,6 +18435,7 @@ noweda	1930-viksne-fasisms	1
 nowedis	1930-viksne-fasisms	1
 nowedìs	1930-viksne-fasisms	2
 nowehleja	1904-brigadere-spriditis	1
+nowehligi	1904-brigadere-spriditis	1
 nowehlu	1914-skalbe-kara-gleznas	1
 nowehro	1930-viksne-fasisms	1
 nowehrojumi	1914-skalbe-kara-gleznas	1
@@ -18773,7 +18769,7 @@ nàs	1930-viksne-fasisms	5
 nâ	1930-viksne-fasisms	2
 nâs	1918-skalbe-kurzeme	1
 nâs	1930-viksne-fasisms	1
-nè	1904-brigadere-spriditis	1
+nè	1904-brigadere-spriditis	2
 nè	1913-skalbe-ziemas-pasakas	1
 nî	1930-viksne-fasisms	2
 nùka	1904-brigadere-spriditis	1
@@ -18999,7 +18995,7 @@ oꞩchi	1911-skalbe-sirds-un-saule	5
 oꞩchi	1913-skalbe-ziemas-pasakas	1
 oꞩchu	1913-skalbe-ziemas-pasakas	2
 oꞩchꞥatajeem	1930-viksne-fasisms	1
-p	1930-viksne-fasisms	5
+p	1930-viksne-fasisms	4
 pa	1904-brigadere-spriditis	109
 pa	1911-skalbe-latvju-dainu-izlase-iii	25
 pa	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	53
@@ -19384,7 +19380,7 @@ pahru	1913-skalbe-ziemas-pasakas	1
 pahrwa	1930-viksne-fasisms	1
 pahrwadaꞩchanas	1930-viksne-fasisms	1
 pahrwadaꞩchanâ	1930-viksne-fasisms	1
-pahrwahrês	1904-brigadere-spriditis	1
+pahrwahrès	1904-brigadere-spriditis	1
 pahrwalde	1930-viksne-fasisms	4
 pahrwaldes	1930-viksne-fasisms	6
 pahrwaldi	1930-viksne-fasisms	4
@@ -19499,7 +19495,6 @@ pakalnâs	1904-brigadere-spriditis	1
 pakalnê	1912-skalbe-sapni-un-teikas	1
 pakalnê	1914-skalbe-kara-gleznas	1
 pakalpigs	1914-skalbe-kara-gleznas	1
-pakalł	1904-brigadere-spriditis	1
 pakampa	1904-brigadere-spriditis	1
 pakaniꞥꞩch	1912-skalbe-sapni-un-teikas	1
 pakar	1930-viksne-fasisms	1
@@ -19517,7 +19512,7 @@ pakawiꞥeem	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 pakawotàs	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 pakaws	1914-skalbe-kara-gleznas	2
 pakawâ	1914-skalbe-kara-gleznas	1
-pakał	1904-brigadere-spriditis	14
+pakał	1904-brigadere-spriditis	15
 pakał	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	3
 pakał	1911-skalbe-pazemigas-dveseles	1
 pakał	1911-skalbe-sirds-un-saule	2
@@ -19740,10 +19735,9 @@ pamaſam	1918-skalbe-kurzeme	1
 pamaſiteja	1930-viksne-fasisms	1
 pamaſàm	1913-skalbe-ziemas-pasakas	1
 pameeloti	1914-skalbe-kara-gleznas	1
-pamehsina	1904-brigadere-spriditis	1
-pamehꞡina	1904-brigadere-spriditis	2
+pamehꞡina	1904-brigadere-spriditis	3
 pamehꞡineet	1930-viksne-fasisms	1
-pamehꞥini	1904-brigadere-spriditis	1
+pamehꞡini	1904-brigadere-spriditis	1
 pameita	1913-skalbe-ziemas-pasakas	1
 pameitas	1913-skalbe-ziemas-pasakas	1
 pameitu	1913-skalbe-ziemas-pasakas	1
@@ -20194,7 +20188,7 @@ pazeltàm	1913-skalbe-ziemas-pasakas	1
 pazeltàs	1914-skalbe-kara-gleznas	1
 pazeltâ	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 pazelꞩchu	1914-skalbe-kara-gleznas	1
-pazeł	1904-brigadere-spriditis	4
+pazeł	1904-brigadere-spriditis	5
 pazeł	1911-skalbe-pazemigas-dveseles	3
 pazeł	1912-skalbe-sapni-un-teikas	1
 pazeł	1913-skalbe-ziemas-pasakas	3
@@ -20206,7 +20200,6 @@ pazełas	1913-skalbe-ziemas-pasakas	1
 pazełas	1914-skalbe-kara-gleznas	1
 pazełu	1911-skalbe-pazemigas-dveseles	1
 pazełu	1912-skalbe-sapni-un-teikas	1
-pazeꞩ	1904-brigadere-spriditis	1
 paziꞥu	1913-skalbe-ziemas-pasakas	1
 pałahwibu	1911-skalbe-pazemigas-dveseles	1
 pałahwigais	1918-skalbe-kurzeme	1
@@ -20227,7 +20220,7 @@ paſaudeta	1912-skalbe-sapni-un-teikas	2
 paſaudeteem	1918-skalbe-kurzeme	1
 paſaudetu	1930-viksne-fasisms	1
 paſaudetus	1912-skalbe-sapni-un-teikas	1
-paſaudês	1904-brigadere-spriditis	1
+paſaudès	1904-brigadere-spriditis	1
 paſchehlojis	1913-skalbe-ziemas-pasakas	1
 paſe	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 paſeltiti	1911-skalbe-latvju-dainu-izlase-iii	1
@@ -20394,6 +20387,7 @@ paꞩaki	1913-skalbe-ziemas-pasakas	1
 paꞩaku	1904-brigadere-spriditis	2
 paꞩaku	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 paꞩaku	1913-skalbe-ziemas-pasakas	3
+paꞩakâ	1912-skalbe-sapni-un-teikas	1
 paꞩakâ	1914-skalbe-kara-gleznas	1
 paꞩakâ	1918-skalbe-kurzeme	2
 paꞩakâs	1914-skalbe-kara-gleznas	1
@@ -20645,8 +20639,8 @@ peedſihwojumus	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 peedſihwojuꞩchi	1911-skalbe-pazemigas-dveseles	1
 peedſihwojuꞩchà	1914-skalbe-kara-gleznas	1
 peedſihwot	1913-skalbe-ziemas-pasakas	1
-peedſihwoſeet	1904-brigadere-spriditis	1
 peedſihwoꞩat	1904-brigadere-spriditis	1
+peedſihwoꞩeet	1904-brigadere-spriditis	1
 peedſima	1911-skalbe-pazemigas-dveseles	1
 peedſimis	1911-skalbe-pazemigas-dveseles	1
 peeeet	1904-brigadere-spriditis	2
@@ -20819,7 +20813,7 @@ peepraꞩi	1914-skalbe-kara-gleznas	1
 peepraꞩijums	1914-skalbe-kara-gleznas	1
 peepuhtàs	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 peepuhſteem	1913-skalbe-ziemas-pasakas	1
-peeradinajuſꞩchi	1918-skalbe-kurzeme	1
+peeradinajuꞩchi	1918-skalbe-kurzeme	1
 peeradinati	1930-viksne-fasisms	1
 peeradis	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 peeradis	1913-skalbe-ziemas-pasakas	1
@@ -21161,7 +21155,7 @@ pelnruꞩchꞣitei	1913-skalbe-ziemas-pasakas	1
 pelnruꞩchꞣiti	1913-skalbe-ziemas-pasakas	1
 pelnu	1911-skalbe-sirds-un-saule	1
 pelnu	1913-skalbe-ziemas-pasakas	3
-pelnôs	1913-skalbe-ziemas-pasakas	9
+pelnôs	1913-skalbe-ziemas-pasakas	8
 peniꞣim	1930-viksne-fasisms	1
 penſija	1930-viksne-fasisms	1
 penſijam	1930-viksne-fasisms	1
@@ -21310,6 +21304,7 @@ pilnâ	1911-skalbe-pazemigas-dveseles	1
 pilnâ	1912-skalbe-sapni-un-teikas	1
 pilnâ	1918-skalbe-kurzeme	1
 pilnâ	1930-viksne-fasisms	1
+pilnôs	1913-skalbe-ziemas-pasakas	1
 pils	1904-brigadere-spriditis	13
 pils	1911-skalbe-latvju-dainu-izlase-iii	1
 pils	1911-skalbe-pazemigas-dveseles	3
@@ -21884,7 +21879,7 @@ preekꞩch	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	3
 preekꞩch	1911-skalbe-pazemigas-dveseles	8
 preekꞩch	1911-skalbe-sirds-un-saule	3
 preekꞩch	1912-skalbe-sapni-un-teikas	3
-preekꞩch	1913-skalbe-ziemas-pasakas	6
+preekꞩch	1913-skalbe-ziemas-pasakas	7
 preekꞩch	1914-skalbe-kara-gleznas	3
 preekꞩch	1918-skalbe-kurzeme	5
 preekꞩch	1930-viksne-fasisms	44
@@ -21939,7 +21934,8 @@ preekꞩchu	1918-skalbe-kurzeme	1
 preekꞩchwahrdu	1930-viksne-fasisms	1
 preekꞩchwahrdâ	1930-viksne-fasisms	1
 preekꞩchwakarâ	1930-viksne-fasisms	1
-preekꞩchâ	1904-brigadere-spriditis	21
+preekꞩchà	1904-brigadere-spriditis	1
+preekꞩchâ	1904-brigadere-spriditis	20
 preekꞩchâ	1911-skalbe-latvju-dainu-izlase-iii	1
 preekꞩchâ	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	10
 preekꞩchâ	1911-skalbe-pazemigas-dveseles	12
@@ -21957,7 +21953,6 @@ preekꞩchſtahwjeem-ſchandarmeem	1930-viksne-fasisms	1
 preekꞩchſtahwji	1930-viksne-fasisms	1
 preekꞩchſtahwju	1930-viksne-fasisms	2
 preekꞩchſtahwjus	1930-viksne-fasisms	1
-preetꞩch	1913-skalbe-ziemas-pasakas	1
 preeweetem	1913-skalbe-ziemas-pasakas	1
 preeweetu	1913-skalbe-ziemas-pasakas	1
 preezajamees	1914-skalbe-kara-gleznas	1
@@ -22650,7 +22645,7 @@ ragu	1911-skalbe-pazemigas-dveseles	1
 ragu	1913-skalbe-ziemas-pasakas	1
 rah	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 rah	1911-skalbe-pazemigas-dveseles	1
-rahda	1904-brigadere-spriditis	12
+rahda	1904-brigadere-spriditis	13
 rahda	1911-skalbe-latvju-dainu-izlase-iii	1
 rahda	1911-skalbe-pazemigas-dveseles	2
 rahda	1912-skalbe-sapni-un-teikas	2
@@ -22743,7 +22738,7 @@ raiſem	1913-skalbe-ziemas-pasakas	1
 raiꞩa	1912-skalbe-sapni-un-teikas	4
 raiꞩija	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 raiꞩiju	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
-raiꞩis	1912-skalbe-sapni-un-teikas	1
+raiꞩìs	1912-skalbe-sapni-un-teikas	1
 rajoneem	1930-viksne-fasisms	1
 rajonâ	1930-viksne-fasisms	1
 rak	1918-skalbe-kurzeme	1
@@ -23094,7 +23089,7 @@ reiſ	1913-skalbe-ziemas-pasakas	18
 reiſ	1914-skalbe-kara-gleznas	1
 reiſ	1918-skalbe-kurzeme	2
 reiſ	1930-viksne-fasisms	4
-reiſe	1904-brigadere-spriditis	4
+reiſe	1904-brigadere-spriditis	3
 reiſe	1913-skalbe-ziemas-pasakas	1
 reiſei	1913-skalbe-ziemas-pasakas	1
 reiſem	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
@@ -23112,6 +23107,7 @@ reiſi	1914-skalbe-kara-gleznas	2
 reiſâ	1914-skalbe-kara-gleznas	1
 reiſâ	1918-skalbe-kurzeme	1
 reiſèm	1913-skalbe-ziemas-pasakas	1
+reiſê	1904-brigadere-spriditis	1
 reiſê	1913-skalbe-ziemas-pasakas	1
 reiſê	1930-viksne-fasisms	11
 rej	1904-brigadere-spriditis	1
@@ -23416,6 +23412,7 @@ rodu	1912-skalbe-sapni-un-teikas	1
 rodàs	1904-brigadere-spriditis	1
 rojams	1904-brigadere-spriditis	1
 rok	1914-skalbe-kara-gleznas	2
+roka	1904-brigadere-spriditis	1
 roka	1911-skalbe-latvju-dainu-izlase-iii	1
 roka	1911-skalbe-sirds-un-saule	2
 roka	1912-skalbe-sapni-un-teikas	7
@@ -23451,7 +23448,7 @@ roku	1913-skalbe-ziemas-pasakas	14
 roku	1914-skalbe-kara-gleznas	5
 roku	1918-skalbe-kurzeme	1
 rokàm	1913-skalbe-ziemas-pasakas	1
-rokâ	1904-brigadere-spriditis	11
+rokâ	1904-brigadere-spriditis	10
 rokâ	1911-skalbe-latvju-dainu-izlase-iii	3
 rokâ	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	6
 rokâ	1911-skalbe-pazemigas-dveseles	2
@@ -23598,7 +23595,7 @@ ruhgto	1914-skalbe-kara-gleznas	1
 ruhgts	1913-skalbe-ziemas-pasakas	3
 ruhgtu	1913-skalbe-ziemas-pasakas	1
 ruhgtuma	1914-skalbe-kara-gleznas	1
-ruhguma	1904-brigadere-spriditis	2
+ruhguma	1904-brigadere-spriditis	3
 ruhgſt	1904-brigadere-spriditis	1
 ruhgſtoꞩcha	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 ruhkdams	1913-skalbe-ziemas-pasakas	1
@@ -23714,6 +23711,7 @@ runu	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 runzi	1911-skalbe-latvju-dainu-izlase-iii	1
 runzi	1913-skalbe-ziemas-pasakas	3
 runzim	1913-skalbe-ziemas-pasakas	3
+runzis	1912-skalbe-sapni-un-teikas	1
 runzis	1913-skalbe-ziemas-pasakas	13
 runziti	1913-skalbe-ziemas-pasakas	2
 runà	1904-brigadere-spriditis	6
@@ -23745,7 +23743,7 @@ ruꞩe	1914-skalbe-kara-gleznas	1
 ràm	1914-skalbe-kara-gleznas	1
 ràs	1930-viksne-fasisms	2
 râ	1930-viksne-fasisms	1
-rè	1904-brigadere-spriditis	3
+rè	1904-brigadere-spriditis	4
 rês	1930-viksne-fasisms	1
 rìs	1930-viksne-fasisms	1
 rīkstu	1911-skalbe-latvju-dainu-izlase-iii	1
@@ -23770,7 +23768,6 @@ saros	1912-skalbe-sapni-un-teikas	2
 sarus	1912-skalbe-sapni-un-teikas	1
 sarâ	1911-skalbe-latvju-dainu-izlase-iii	1
 saule	1914-skalbe-kara-gleznas	1
-sauzeja	1904-brigadere-spriditis	1
 sała	1911-skalbe-latvju-dainu-izlase-iii	6
 sałas	1911-skalbe-latvju-dainu-izlase-iii	1
 sałas	1911-skalbe-sirds-un-saule	1
@@ -23788,13 +23785,11 @@ scheem	1918-skalbe-kurzeme	1
 schehl	1904-brigadere-spriditis	1
 schehl	1911-skalbe-sirds-un-saule	3
 schehli	1904-brigadere-spriditis	1
+schehlotajs	1904-brigadere-spriditis	1
 schi	1914-skalbe-kara-gleznas	1
 schihdi	1914-skalbe-kara-gleznas	1
 schis	1918-skalbe-kurzeme	1
 schuhſt	1904-brigadere-spriditis	1
-schꞣirꞩimees	1904-brigadere-spriditis	1
-schꞣuhten	1904-brigadere-spriditis	2
-schꞣuhtene	1904-brigadere-spriditis	2
 schꞥahkdams	1904-brigadere-spriditis	1
 schꞥaudſ	1911-skalbe-sirds-un-saule	1
 sebaſtians	1914-skalbe-kara-gleznas	1
@@ -23829,6 +23824,7 @@ seltite	1904-brigadere-spriditis	15
 seltites	1904-brigadere-spriditis	2
 seltiti	1904-brigadere-spriditis	2
 selts	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
+seltà	1904-brigadere-spriditis	1
 seltâ	1913-skalbe-ziemas-pasakas	1
 sem	1911-skalbe-latvju-dainu-izlase-iii	7
 sem	1911-skalbe-pazemigas-dveseles	1
@@ -23883,9 +23879,6 @@ siꞥa	1911-skalbe-pazemigas-dveseles	1
 siꞥas	1930-viksne-fasisms	1
 skaistums	1918-skalbe-kurzeme	1
 skalbes	1918-skalbe-kurzeme	1
-skatees	1904-brigadere-spriditis	1
-skatàs	1904-brigadere-spriditis	2
-skreenat	1904-brigadere-spriditis	1
 so	1911-skalbe-pazemigas-dveseles	1
 soka	1911-skalbe-latvju-dainu-izlase-iii	2
 soz	1930-viksne-fasisms	3
@@ -23899,7 +23892,7 @@ sozialdemokrats	1930-viksne-fasisms	2
 sozialiſtiꞩko	1930-viksne-fasisms	1
 spartaks	1930-viksne-fasisms	1
 spr	1930-viksne-fasisms	19
-sprihditis	1904-brigadere-spriditis	1
+sprihditis	1904-brigadere-spriditis	2
 sprꞩ	1930-viksne-fasisms	3
 st	1914-skalbe-kara-gleznas	1
 stabuli	1904-brigadere-spriditis	2
@@ -23974,12 +23967,12 @@ t	1904-brigadere-spriditis	6
 t	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 t	1930-viksne-fasisms	58
 t..t	1904-brigadere-spriditis	1
-ta	1904-brigadere-spriditis	51
+ta	1904-brigadere-spriditis	55
 ta	1911-skalbe-latvju-dainu-izlase-iii	42
 ta	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	22
 ta	1911-skalbe-pazemigas-dveseles	18
 ta	1911-skalbe-sirds-un-saule	10
-ta	1912-skalbe-sapni-un-teikas	17
+ta	1912-skalbe-sapni-un-teikas	16
 ta	1913-skalbe-ziemas-pasakas	56
 ta	1914-skalbe-kara-gleznas	5
 ta	1918-skalbe-kurzeme	13
@@ -24058,6 +24051,7 @@ tahdu	1911-skalbe-pazemigas-dveseles	1
 tahdu	1913-skalbe-ziemas-pasakas	3
 tahdu	1930-viksne-fasisms	3
 tahdus	1904-brigadere-spriditis	1
+tahdus	1913-skalbe-ziemas-pasakas	1
 tahdus	1930-viksne-fasisms	1
 tahdàm	1930-viksne-fasisms	3
 tahdâ	1911-skalbe-pazemigas-dveseles	2
@@ -24095,7 +24089,6 @@ tahluma	1914-skalbe-kara-gleznas	1
 tahlumam	1911-skalbe-pazemigas-dveseles	1
 tahlumi	1911-skalbe-pazemigas-dveseles	1
 tahlumâ	1911-skalbe-pazemigas-dveseles	1
-tahlàm	1912-skalbe-sapni-un-teikas	3
 tahlâ	1911-skalbe-sirds-un-saule	2
 tahlê	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 tahlê	1911-skalbe-sirds-un-saule	1
@@ -24104,7 +24097,6 @@ tahm	1904-brigadere-spriditis	1
 tahpele	1913-skalbe-ziemas-pasakas	1
 tahrps	1911-skalbe-pazemigas-dveseles	1
 tahs	1904-brigadere-spriditis	11
-tahtu	1913-skalbe-ziemas-pasakas	1
 tahła	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 tahła	1913-skalbe-ziemas-pasakas	2
 tahłajos	1930-viksne-fasisms	1
@@ -24119,7 +24111,7 @@ tahłos	1914-skalbe-kara-gleznas	1
 tahłu	1911-skalbe-latvju-dainu-izlase-iii	14
 tahłu	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	3
 tahłu	1912-skalbe-sapni-un-teikas	10
-tahłu	1913-skalbe-ziemas-pasakas	7
+tahłu	1913-skalbe-ziemas-pasakas	8
 tahłu	1914-skalbe-kara-gleznas	3
 tahłu	1930-viksne-fasisms	1
 tahłums	1914-skalbe-kara-gleznas	1
@@ -24127,6 +24119,7 @@ tahłumâ	1904-brigadere-spriditis	1
 tahłumâ	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	9
 tahłumâ	1913-skalbe-ziemas-pasakas	3
 tahłumâ	1914-skalbe-kara-gleznas	2
+tahłàm	1912-skalbe-sapni-un-teikas	3
 tahłâ	1911-skalbe-pazemigas-dveseles	1
 tahłâ	1912-skalbe-sapni-un-teikas	1
 tahłâ	1930-viksne-fasisms	2
@@ -24193,8 +24186,9 @@ taka	1911-skalbe-pazemigas-dveseles	1
 taka	1911-skalbe-sirds-un-saule	1
 taka	1912-skalbe-sapni-un-teikas	2
 takeem	1913-skalbe-ziemas-pasakas	1
-takta	1904-brigadere-spriditis	2
+takta	1904-brigadere-spriditis	1
 takts	1904-brigadere-spriditis	1
+taktâ	1904-brigadere-spriditis	1
 taku	1911-skalbe-pazemigas-dveseles	1
 taku	1911-skalbe-sirds-un-saule	1
 taku	1912-skalbe-sapni-un-teikas	2
@@ -24951,8 +24945,7 @@ tornis	1913-skalbe-ziemas-pasakas	3
 torniti	1914-skalbe-kara-gleznas	1
 tornits	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 torniꞩcheem	1914-skalbe-kara-gleznas	1
-tornì	1904-brigadere-spriditis	1
-tornî	1904-brigadere-spriditis	8
+tornî	1904-brigadere-spriditis	9
 tornî	1913-skalbe-ziemas-pasakas	1
 torꞥa	1904-brigadere-spriditis	1
 torꞥa	1911-skalbe-pazemigas-dveseles	1
@@ -25342,7 +25335,7 @@ tur	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	14
 tur	1911-skalbe-pazemigas-dveseles	34
 tur	1911-skalbe-sirds-un-saule	9
 tur	1912-skalbe-sapni-un-teikas	42
-tur	1913-skalbe-ziemas-pasakas	80
+tur	1913-skalbe-ziemas-pasakas	81
 tur	1914-skalbe-kara-gleznas	15
 tur	1918-skalbe-kurzeme	28
 tur	1930-viksne-fasisms	8
@@ -25468,17 +25461,16 @@ twihka	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	2
 twihkuꞩi	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 twihkſt	1912-skalbe-sapni-un-teikas	1
 twihkſt	1913-skalbe-ziemas-pasakas	1
-tà	1904-brigadere-spriditis	66
+tà	1904-brigadere-spriditis	62
 tà	1911-skalbe-latvju-dainu-izlase-iii	13
 tà	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	12
 tà	1911-skalbe-pazemigas-dveseles	22
 tà	1911-skalbe-sirds-un-saule	1
-tà	1912-skalbe-sapni-un-teikas	20
+tà	1912-skalbe-sapni-un-teikas	21
 tà	1913-skalbe-ziemas-pasakas	38
 tà	1914-skalbe-kara-gleznas	11
 tà	1918-skalbe-kurzeme	13
 tà	1930-viksne-fasisms	63
-tà-à-à	1904-brigadere-spriditis	1
 tàm	1904-brigadere-spriditis	1
 tàm	1911-skalbe-latvju-dainu-izlase-iii	2
 tàm	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
@@ -25502,15 +25494,13 @@ tàs	1913-skalbe-ziemas-pasakas	29
 tàs	1914-skalbe-kara-gleznas	3
 tàs	1918-skalbe-kurzeme	5
 tàs	1930-viksne-fasisms	9
-tà—à—à	1904-brigadere-spriditis	1
+tà—à—à	1904-brigadere-spriditis	2
 tâ	1911-skalbe-latvju-dainu-izlase-iii	1
 tîk	1914-skalbe-kara-gleznas	1
 tîs	1914-skalbe-kara-gleznas	1
 tſcha	1904-brigadere-spriditis	1
 tſchaloja	1918-skalbe-kurzeme	1
 tſcheekuru	1904-brigadere-spriditis	1
-tſchetr	1904-brigadere-spriditis	1
-tſchiwina	1904-brigadere-spriditis	1
 tꞩchab	1912-skalbe-sapni-un-teikas	1
 tꞩchakla	1913-skalbe-ziemas-pasakas	1
 tꞩchakli	1911-skalbe-pazemigas-dveseles	1
@@ -25536,6 +25526,7 @@ tꞩchemeem	1911-skalbe-pazemigas-dveseles	1
 tꞩchemeem	1912-skalbe-sapni-un-teikas	1
 tꞩchems	1914-skalbe-kara-gleznas	1
 tꞩchemureem	1914-skalbe-kara-gleznas	1
+tꞩchetr	1904-brigadere-spriditis	1
 tꞩchetram	1904-brigadere-spriditis	2
 tꞩchetras	1904-brigadere-spriditis	2
 tꞩchetras	1913-skalbe-ziemas-pasakas	1
@@ -25560,6 +25551,7 @@ tꞩchina	1904-brigadere-spriditis	2
 tꞩchinawneeku	1930-viksne-fasisms	1
 tꞩchinowneeku	1930-viksne-fasisms	1
 tꞩchirkſt	1914-skalbe-kara-gleznas	1
+tꞩchiwina	1904-brigadere-spriditis	1
 tꞩchiwinadami	1914-skalbe-kara-gleznas	1
 tꞩchiwinaja	1918-skalbe-kurzeme	1
 tꞩchu	1930-viksne-fasisms	2
@@ -25678,8 +25670,6 @@ uhꞩam	1918-skalbe-kurzeme	2
 uhꞩas	1913-skalbe-ziemas-pasakas	1
 uhꞩiꞥam	1912-skalbe-sapni-un-teikas	1
 uhꞩiꞥꞩch	1912-skalbe-sapni-un-teikas	5
-uiſ	1913-skalbe-ziemas-pasakas	1
-uiſꞩaules	1913-skalbe-ziemas-pasakas	1
 uldſ	1914-skalbe-kara-gleznas	1
 ulmaꞥi	1930-viksne-fasisms	1
 ulmaꞥu-berꞡu	1930-viksne-fasisms	1
@@ -25692,13 +25682,12 @@ un	1912-skalbe-sapni-un-teikas	164
 un	1913-skalbe-ziemas-pasakas	904
 un	1914-skalbe-kara-gleznas	250
 un	1918-skalbe-kurzeme	167
-un	1930-viksne-fasisms	564
+un	1930-viksne-fasisms	567
 ungarijas	1930-viksne-fasisms	1
 uni	1930-viksne-fasisms	1
 uniformu	1914-skalbe-kara-gleznas	1
 uniformâ	1911-skalbe-pazemigas-dveseles	1
 untumi	1914-skalbe-kara-gleznas	1
-unꞩcha	1913-skalbe-ziemas-pasakas	1
 upe	1904-brigadere-spriditis	1
 upe	1911-skalbe-latvju-dainu-izlase-iii	9
 upe	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	2
@@ -25766,7 +25755,7 @@ uſ	1911-skalbe-latvju-dainu-izlase-iii	27
 uſ	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	92
 uſ	1911-skalbe-pazemigas-dveseles	109
 uſ	1911-skalbe-sirds-un-saule	14
-uſ	1912-skalbe-sapni-un-teikas	53
+uſ	1912-skalbe-sapni-un-teikas	54
 uſ	1913-skalbe-ziemas-pasakas	211
 uſ	1914-skalbe-kara-gleznas	57
 uſ	1918-skalbe-kurzeme	60
@@ -25822,7 +25811,6 @@ uſdſihwojot	1930-viksne-fasisms	1
 uſdſihwot	1930-viksne-fasisms	1
 uſdſinam	1904-brigadere-spriditis	1
 uſdſirkſtija	1911-skalbe-pazemigas-dveseles	1
-uſe	1912-skalbe-sapni-un-teikas	1
 uſeet	1911-skalbe-pazemigas-dveseles	1
 uſeet	1912-skalbe-sapni-un-teikas	1
 uſejamàs	1914-skalbe-kara-gleznas	1
@@ -26020,6 +26008,7 @@ uſwaras	1930-viksne-fasisms	1
 uſwarejuꞩchi	1918-skalbe-kurzeme	1
 uſwaret	1911-skalbe-pazemigas-dveseles	1
 uſwaretaji	1914-skalbe-kara-gleznas	1
+uſwaroꞩchais	1930-viksne-fasisms	1
 uſwaru	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 uſwaru	1930-viksne-fasisms	1
 uſwarès	1914-skalbe-kara-gleznas	1
@@ -26091,6 +26080,7 @@ uſꞩkats	1930-viksne-fasisms	1
 uſꞩkatu	1930-viksne-fasisms	1
 uſꞩkatus	1930-viksne-fasisms	2
 uſꞩkreetu	1914-skalbe-kara-gleznas	1
+uſꞩkrej	1904-brigadere-spriditis	1
 uſꞩmaida	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 uſꞩmaidija	1914-skalbe-kara-gleznas	1
 uſꞩpeeſch	1930-viksne-fasisms	1
@@ -26106,8 +26096,6 @@ uſꞩpridſinats	1914-skalbe-kara-gleznas	1
 uſꞩwaru	1904-brigadere-spriditis	1
 uſꞩwehra	1930-viksne-fasisms	1
 uſꞩweram	1930-viksne-fasisms	1
-uſꞩꞩkrej	1904-brigadere-spriditis	1
-uꞩꞩiſas	1913-skalbe-ziemas-pasakas	1
 v	1914-skalbe-kara-gleznas	1
 vaiņaeciņš	1911-skalbe-latvju-dainu-izlase-iii	2
 vaterland	1912-skalbe-sapni-un-teikas	1
@@ -27184,7 +27172,7 @@ weetas	1911-skalbe-pazemigas-dveseles	2
 weetas	1913-skalbe-ziemas-pasakas	6
 weetas	1914-skalbe-kara-gleznas	3
 weetas	1918-skalbe-kurzeme	1
-weetas	1930-viksne-fasisms	6
+weetas	1930-viksne-fasisms	7
 weetes	1930-viksne-fasisms	1
 weetiꞥa	1911-skalbe-latvju-dainu-izlase-iii	1
 weetiꞥas	1914-skalbe-kara-gleznas	1
@@ -27269,7 +27257,6 @@ wehji	1912-skalbe-sapni-un-teikas	2
 wehji	1913-skalbe-ziemas-pasakas	1
 wehjiꞥis	1911-skalbe-latvju-dainu-izlase-iii	3
 wehjiꞥu	1911-skalbe-latvju-dainu-izlase-iii	1
-wehjiꞩch	1912-skalbe-sapni-un-teikas	1
 wehjlukturis	1914-skalbe-kara-gleznas	1
 wehjputeꞥa	1911-skalbe-sirds-un-saule	1
 wehjs	1912-skalbe-sapni-un-teikas	2
@@ -27288,6 +27275,7 @@ wehjꞩch	1904-brigadere-spriditis	2
 wehjꞩch	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	3
 wehjꞩch	1911-skalbe-pazemigas-dveseles	10
 wehjꞩch	1911-skalbe-sirds-un-saule	7
+wehjꞩch	1912-skalbe-sapni-un-teikas	1
 wehjꞩch	1913-skalbe-ziemas-pasakas	11
 wehjꞩch	1914-skalbe-kara-gleznas	1
 wehjꞩch	1918-skalbe-kurzeme	1
@@ -27439,7 +27427,6 @@ wehſturiſko	1918-skalbe-kurzeme	1
 wehſturiꞩkà	1914-skalbe-kara-gleznas	1
 wehſturê	1930-viksne-fasisms	4
 wehſtułu	1914-skalbe-kara-gleznas	1
-wehſꞩeem	1913-skalbe-ziemas-pasakas	1
 wehꞩa	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 wehꞩa	1912-skalbe-sapni-un-teikas	1
 wehꞩa	1913-skalbe-ziemas-pasakas	1
@@ -27448,6 +27435,7 @@ wehꞩas	1911-skalbe-sirds-un-saule	1
 wehꞩas	1912-skalbe-sapni-un-teikas	1
 wehꞩee	1913-skalbe-ziemas-pasakas	1
 wehꞩeem	1912-skalbe-sapni-un-teikas	1
+wehꞩeem	1913-skalbe-ziemas-pasakas	1
 wehꞩejas	1904-brigadere-spriditis	1
 wehꞩi	1913-skalbe-ziemas-pasakas	2
 wehꞩinaja	1911-skalbe-latvju-dainu-izlase-iii	1
@@ -27459,7 +27447,7 @@ wehꞩma	1913-skalbe-ziemas-pasakas	1
 wehꞩmains	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 wehꞩmam	1913-skalbe-ziemas-pasakas	1
 wehꞩmas	1913-skalbe-ziemas-pasakas	1
-wehꞩminas	1913-skalbe-ziemas-pasakas	1
+wehꞩmiꞥas	1913-skalbe-ziemas-pasakas	1
 wehꞩmo	1914-skalbe-kara-gleznas	1
 wehꞩmoja	1914-skalbe-kara-gleznas	1
 wehꞩo	1914-skalbe-kara-gleznas	1
@@ -27975,7 +27963,6 @@ wineju	1904-brigadere-spriditis	3
 winejuꞩe	1904-brigadere-spriditis	1
 wineꞩchu	1904-brigadere-spriditis	1
 wingree	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
-winꞥa	1913-skalbe-ziemas-pasakas	1
 winꞩch	1914-skalbe-kara-gleznas	1
 wira	1913-skalbe-ziemas-pasakas	1
 wiradams	1913-skalbe-ziemas-pasakas	1
@@ -28178,7 +28165,7 @@ wiꞥa	1911-skalbe-latvju-dainu-izlase-iii	1
 wiꞥa	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	72
 wiꞥa	1911-skalbe-pazemigas-dveseles	71
 wiꞥa	1912-skalbe-sapni-un-teikas	3
-wiꞥa	1913-skalbe-ziemas-pasakas	206
+wiꞥa	1913-skalbe-ziemas-pasakas	207
 wiꞥa	1914-skalbe-kara-gleznas	17
 wiꞥa	1918-skalbe-kurzeme	20
 wiꞥa	1930-viksne-fasisms	23
@@ -28381,7 +28368,7 @@ wokſahli	1914-skalbe-kara-gleznas	1
 wokſales	1914-skalbe-kara-gleznas	2
 wokſalê	1914-skalbe-kara-gleznas	1
 woldemars	1930-viksne-fasisms	1
-woloduo	1904-brigadere-spriditis	1
+wolodu	1904-brigadere-spriditis	1
 woluzinarus	1930-viksne-fasisms	1
 woluzionaras	1930-viksne-fasisms	1
 woluzionareem	1930-viksne-fasisms	2
@@ -29065,6 +29052,7 @@ zumu	1911-skalbe-pazemigas-dveseles	1
 zunftes	1930-viksne-fasisms	1
 zuꞩimas	1930-viksne-fasisms	1
 zìs	1930-viksne-fasisms	1
+à	1904-brigadere-spriditis	1
 è	1904-brigadere-spriditis	1
 ìſꞣehmoto	1914-skalbe-kara-gleznas	1
 ła	1930-viksne-fasisms	1
@@ -29092,7 +29080,7 @@ zìs	1930-viksne-fasisms	1
 łauj	1913-skalbe-ziemas-pasakas	2
 łaujam	1914-skalbe-kara-gleznas	1
 łaujam	1918-skalbe-kurzeme	1
-łauna	1904-brigadere-spriditis	4
+łauna	1904-brigadere-spriditis	3
 łauna	1911-skalbe-latvju-dainu-izlase-iii	2
 łauna	1913-skalbe-ziemas-pasakas	4
 łaunais	1911-skalbe-sirds-un-saule	1
@@ -29152,7 +29140,6 @@ zìs	1930-viksne-fasisms	1
 ſadiſti	1930-viksne-fasisms	1
 ſag	1930-viksne-fasisms	1
 ſaglis	1913-skalbe-ziemas-pasakas	1
-ſagruwuꞩchas	1912-skalbe-sapni-un-teikas	1
 ſagàs	1913-skalbe-ziemas-pasakas	2
 ſagłeem	1914-skalbe-kara-gleznas	1
 ſagłu	1930-viksne-fasisms	2
@@ -29288,7 +29275,7 @@ zìs	1930-viksne-fasisms	1
 ſała	1904-brigadere-spriditis	1
 ſała	1911-skalbe-latvju-dainu-izlase-iii	6
 ſała	1911-skalbe-pazemigas-dveseles	2
-ſała	1912-skalbe-sapni-un-teikas	6
+ſała	1912-skalbe-sapni-un-teikas	5
 ſała	1913-skalbe-ziemas-pasakas	2
 ſała	1914-skalbe-kara-gleznas	1
 ſałai	1912-skalbe-sapni-un-teikas	1
@@ -29336,7 +29323,7 @@ zìs	1930-viksne-fasisms	1
 ſałàs	1914-skalbe-kara-gleznas	1
 ſałàs	1918-skalbe-kurzeme	1
 ſałâ	1911-skalbe-sirds-un-saule	1
-ſałâ	1912-skalbe-sapni-un-teikas	9
+ſałâ	1912-skalbe-sapni-un-teikas	10
 ſałâ	1913-skalbe-ziemas-pasakas	2
 ſałâ	1914-skalbe-kara-gleznas	1
 ſałâ	1918-skalbe-kurzeme	1
@@ -29388,6 +29375,7 @@ zìs	1930-viksne-fasisms	1
 ſchehl	1911-skalbe-latvju-dainu-izlase-iii	1
 ſchehl	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	2
 ſchehl	1914-skalbe-kara-gleznas	1
+ſchehlabaina	1912-skalbe-sapni-un-teikas	1
 ſchehlas	1911-skalbe-latvju-dainu-izlase-iii	1
 ſchehlaſtibas	1930-viksne-fasisms	4
 ſchehli	1911-skalbe-latvju-dainu-izlase-iii	1
@@ -29519,8 +29507,8 @@ zìs	1930-viksne-fasisms	1
 ſeedot	1930-viksne-fasisms	1
 ſeedoꞩcha	1913-skalbe-ziemas-pasakas	1
 ſeedoꞩchas	1913-skalbe-ziemas-pasakas	1
+ſeedoꞩcheem	1904-brigadere-spriditis	1
 ſeedoꞩcheem	1913-skalbe-ziemas-pasakas	1
-ſeedoꞩcheenn	1904-brigadere-spriditis	1
 ſeedoꞩchs	1912-skalbe-sapni-un-teikas	1
 ſeedoꞩchà	1913-skalbe-ziemas-pasakas	1
 ſeedoꞩchâ	1913-skalbe-ziemas-pasakas	2
@@ -29829,7 +29817,6 @@ zìs	1930-viksne-fasisms	1
 ſils	1911-skalbe-sirds-un-saule	2
 ſils	1912-skalbe-sapni-un-teikas	1
 ſils	1913-skalbe-ziemas-pasakas	2
-ſiltàm	1912-skalbe-sapni-un-teikas	2
 ſilu	1911-skalbe-pazemigas-dveseles	1
 ſilu	1911-skalbe-sirds-un-saule	1
 ſilu	1912-skalbe-sapni-un-teikas	1
@@ -30043,7 +30030,6 @@ zìs	1930-viksne-fasisms	1
 ſozialiſtiꞩkàs	1930-viksne-fasisms	4
 ſozialnodewejs	1930-viksne-fasisms	1
 ſpeedàs	1913-skalbe-ziemas-pasakas	1
-ſpehja	1904-brigadere-spriditis	1
 ſpehka	1914-skalbe-kara-gleznas	1
 ſpoſchu	1918-skalbe-kurzeme	1
 ſta	1904-brigadere-spriditis	1
@@ -30465,7 +30451,7 @@ zìs	1930-viksne-fasisms	1
 ſtrautiꞥꞩch	1912-skalbe-sapni-un-teikas	1
 ſtrauts	1911-skalbe-pazemigas-dveseles	1
 ſtrautâ	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
-ſtrauſa	1912-skalbe-sapni-un-teikas	1
+ſtrauꞩa	1912-skalbe-sapni-un-teikas	1
 ſtrazijam	1930-viksne-fasisms	1
 ſtraſchꞥìki	1914-skalbe-kara-gleznas	1
 ſtraſdi	1913-skalbe-ziemas-pasakas	1
@@ -30662,15 +30648,15 @@ zìs	1930-viksne-fasisms	1
 ꞡehrbto	1911-skalbe-pazemigas-dveseles	1
 ꞡehrbuꞩchees	1914-skalbe-kara-gleznas	2
 ꞡehrbuꞩchàs	1918-skalbe-kurzeme	1
-ꞡehrbuꞩês	1904-brigadere-spriditis	1
+ꞡehrbuꞩès	1904-brigadere-spriditis	1
 ꞡehrbâ	1904-brigadere-spriditis	1
 ꞡehwele	1914-skalbe-kara-gleznas	1
 ꞡehwelem	1914-skalbe-kara-gleznas	2
 ꞡelnizu	1913-skalbe-ziemas-pasakas	1
 ꞡen	1930-viksne-fasisms	9
 ꞡenera	1930-viksne-fasisms	1
-ꞡenerali	1913-skalbe-ziemas-pasakas	1
 ꞡenerałeem	1930-viksne-fasisms	2
+ꞡenerałi	1913-skalbe-ziemas-pasakas	1
 ꞡenerału	1930-viksne-fasisms	2
 ꞡenija	1914-skalbe-kara-gleznas	1
 ꞡenzi	1914-skalbe-kara-gleznas	1
@@ -30724,7 +30710,6 @@ zìs	1930-viksne-fasisms	1
 ꞣehms	1913-skalbe-ziemas-pasakas	1
 ꞣehmu	1911-skalbe-pazemigas-dveseles	1
 ꞣehni	1913-skalbe-ziemas-pasakas	1
-ꞣehninwalſtis	1912-skalbe-sapni-un-teikas	1
 ꞣehniꞥ	1904-brigadere-spriditis	9
 ꞣehniꞥ	1913-skalbe-ziemas-pasakas	3
 ꞣehniꞥa	1904-brigadere-spriditis	13
@@ -30742,6 +30727,7 @@ zìs	1930-viksne-fasisms	1
 ꞣehniꞥu	1904-brigadere-spriditis	3
 ꞣehniꞥu	1911-skalbe-pazemigas-dveseles	1
 ꞣehniꞥu	1913-skalbe-ziemas-pasakas	1
+ꞣehniꞥwalſtis	1912-skalbe-sapni-un-teikas	1
 ꞣehniꞥâ	1913-skalbe-ziemas-pasakas	1
 ꞣehniꞥꞩch	1904-brigadere-spriditis	42
 ꞣehniꞥꞩch	1911-skalbe-pazemigas-dveseles	10
@@ -30872,7 +30858,6 @@ zìs	1930-viksne-fasisms	1
 ꞥirgajas	1904-brigadere-spriditis	5
 ꞥirgajas	1911-skalbe-sirds-un-saule	1
 ꞥok	1914-skalbe-kara-gleznas	1
-ꞥowehligi	1904-brigadere-spriditis	1
 ꞥu	1930-viksne-fasisms	1
 ꞥurd	1914-skalbe-kara-gleznas	1
 ꞥurdeja	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
@@ -31019,6 +31004,7 @@ zìs	1930-viksne-fasisms	1
 ꞩagrumboja	1913-skalbe-ziemas-pasakas	1
 ꞩagrumboti	1911-skalbe-pazemigas-dveseles	1
 ꞩagruwis	1914-skalbe-kara-gleznas	1
+ꞩagruwuꞩchas	1912-skalbe-sapni-un-teikas	1
 ꞩagruſduꞩchu	1911-skalbe-pazemigas-dveseles	1
 ꞩaguhſtijuꞩchi	1914-skalbe-kara-gleznas	1
 ꞩaguhſtitu	1914-skalbe-kara-gleznas	1
@@ -31055,8 +31041,8 @@ zìs	1930-viksne-fasisms	1
 ꞩahku	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	2
 ꞩahkuma	1930-viksne-fasisms	1
 ꞩahkumu	1913-skalbe-ziemas-pasakas	1
-ꞩahkuſe	1913-skalbe-ziemas-pasakas	1
 ꞩahkuꞩchi	1930-viksne-fasisms	1
+ꞩahkuꞩe	1913-skalbe-ziemas-pasakas	1
 ꞩahkuꞩe	1918-skalbe-kurzeme	1
 ꞩahkàm	1914-skalbe-kara-gleznas	1
 ꞩahkàs	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	2
@@ -31269,6 +31255,7 @@ zìs	1930-viksne-fasisms	1
 ꞩaki	1930-viksne-fasisms	1
 ꞩakko	1930-viksne-fasisms	1
 ꞩakleedſàs	1911-skalbe-pazemigas-dveseles	1
+ꞩakneebtàm	1904-brigadere-spriditis	1
 ꞩaknem	1911-skalbe-pazemigas-dveseles	1
 ꞩaknem	1912-skalbe-sapni-un-teikas	1
 ꞩaknem	1913-skalbe-ziemas-pasakas	8
@@ -31473,7 +31460,6 @@ zìs	1930-viksne-fasisms	1
 ꞩamteniti	1911-skalbe-latvju-dainu-izlase-iii	1
 ꞩamtâ	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 ꞩamulꞩuꞩchâ	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
-ꞩan	1904-brigadere-spriditis	2
 ꞩan	1911-skalbe-sirds-un-saule	2
 ꞩan	1912-skalbe-sapni-un-teikas	4
 ꞩanahk	1911-skalbe-pazemigas-dveseles	1
@@ -31494,7 +31480,7 @@ zìs	1930-viksne-fasisms	1
 ꞩanitaràs	1930-viksne-fasisms	2
 ꞩanitarâ	1930-viksne-fasisms	1
 ꞩantimu	1930-viksne-fasisms	1
-ꞩanz	1904-brigadere-spriditis	2
+ꞩanz	1904-brigadere-spriditis	1
 ꞩaorganiſetees	1930-viksne-fasisms	1
 ꞩapakaja	1914-skalbe-kara-gleznas	1
 ꞩapelnit	1911-skalbe-pazemigas-dveseles	1
@@ -31899,7 +31885,7 @@ zìs	1930-viksne-fasisms	1
 ꞩaulê	1913-skalbe-ziemas-pasakas	3
 ꞩaulê	1914-skalbe-kara-gleznas	3
 ꞩaulê	1918-skalbe-kurzeme	5
-ꞩauz	1904-brigadere-spriditis	17
+ꞩauz	1904-brigadere-spriditis	18
 ꞩauz	1911-skalbe-latvju-dainu-izlase-iii	1
 ꞩauz	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	2
 ꞩauz	1911-skalbe-pazemigas-dveseles	1
@@ -31920,6 +31906,7 @@ zìs	1930-viksne-fasisms	1
 ꞩauzas	1911-skalbe-pazemigas-dveseles	1
 ꞩauzeeniꞥꞩch	1911-skalbe-latvju-dainu-izlase-iii	1
 ꞩauzeens	1914-skalbe-kara-gleznas	1
+ꞩauzeja	1904-brigadere-spriditis	1
 ꞩauzejs	1904-brigadere-spriditis	23
 ꞩauzeju	1904-brigadere-spriditis	1
 ꞩauzos	1914-skalbe-kara-gleznas	1
@@ -32129,7 +32116,6 @@ zìs	1930-viksne-fasisms	1
 ꞩaꞣers	1913-skalbe-ziemas-pasakas	1
 ꞩaꞣerꞩi	1904-brigadere-spriditis	1
 ꞩaꞣildojuꞩès	1914-skalbe-kara-gleznas	1
-ꞩaꞣneebtàm	1904-brigadere-spriditis	1
 ꞩaꞥehma	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 ꞩaꞥehma	1911-skalbe-pazemigas-dveseles	2
 ꞩaꞥehma	1913-skalbe-ziemas-pasakas	5
@@ -32401,8 +32387,6 @@ zìs	1930-viksne-fasisms	1
 ꞩcheem	1930-viksne-fasisms	10
 ꞩchees	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 ꞩchees	1930-viksne-fasisms	1
-ꞩchehlabaina	1912-skalbe-sapni-un-teikas	1
-ꞩchehlotajs	1904-brigadere-spriditis	1
 ꞩchehlꞩirdigai	1914-skalbe-kara-gleznas	1
 ꞩchejeenes	1914-skalbe-kara-gleznas	2
 ꞩchelis	1904-brigadere-spriditis	1
@@ -32627,7 +32611,6 @@ zìs	1930-viksne-fasisms	1
 ꞩchìs	1918-skalbe-kurzeme	3
 ꞩchìs	1930-viksne-fasisms	11
 ꞩchî	1930-viksne-fasisms	2
-ꞩchûahkt	1904-brigadere-spriditis	1
 ꞩchłahza	1918-skalbe-kurzeme	1
 ꞩchłeem	1914-skalbe-kara-gleznas	1
 ꞩchłirzes	1930-viksne-fasisms	1
@@ -32710,16 +32693,19 @@ zìs	1930-viksne-fasisms	1
 ꞩchꞣirſta	1911-skalbe-sirds-un-saule	1
 ꞩchꞣirſtija	1913-skalbe-ziemas-pasakas	1
 ꞩchꞣirꞩchanàs	1912-skalbe-sapni-un-teikas	2
+ꞩchꞣirꞩimees	1904-brigadere-spriditis	1
 ꞩchꞣis	1914-skalbe-kara-gleznas	1
 ꞩchꞣita	1911-skalbe-sirds-un-saule	1
 ꞩchꞣuhnim	1914-skalbe-kara-gleznas	1
+ꞩchꞣuhten	1904-brigadere-spriditis	2
+ꞩchꞣuhtene	1904-brigadere-spriditis	2
 ꞩchꞣuhꞥeem	1914-skalbe-kara-gleznas	1
 ꞩchꞣuhꞥi	1914-skalbe-kara-gleznas	2
 ꞩchꞥahkdama	1913-skalbe-ziemas-pasakas	1
 ꞩchꞥahkdamas	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 ꞩchꞥahkdams	1913-skalbe-ziemas-pasakas	1
 ꞩchꞥahkoꞥa	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
-ꞩchꞥahkt	1904-brigadere-spriditis	2
+ꞩchꞥahkt	1904-brigadere-spriditis	3
 ꞩchꞥahkt	1918-skalbe-kurzeme	1
 ꞩchꞥahkuꞩchas	1914-skalbe-kara-gleznas	1
 ꞩchꞥahkꞩchana	1914-skalbe-kara-gleznas	1
@@ -33023,7 +33009,6 @@ zìs	1930-viksne-fasisms	1
 ꞩeles	1918-skalbe-kurzeme	1
 ꞩeli	1913-skalbe-ziemas-pasakas	1
 ꞩelibas	1930-viksne-fasisms	1
-ꞩeltà	1904-brigadere-spriditis	1
 ꞩem	1930-viksne-fasisms	1
 ꞩemê	1914-skalbe-kara-gleznas	1
 ꞩemê	1918-skalbe-kurzeme	1
@@ -33075,7 +33060,7 @@ zìs	1930-viksne-fasisms	1
 ꞩewaſtopolê	1930-viksne-fasisms	1
 ꞩewi	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	5
 ꞩewi	1911-skalbe-pazemigas-dveseles	6
-ꞩewi	1912-skalbe-sapni-un-teikas	2
+ꞩewi	1912-skalbe-sapni-un-teikas	1
 ꞩewi	1913-skalbe-ziemas-pasakas	7
 ꞩewi	1930-viksne-fasisms	7
 ꞩewim	1930-viksne-fasisms	2
@@ -33096,6 +33081,7 @@ zìs	1930-viksne-fasisms	1
 ꞩewiꞩchꞣus	1930-viksne-fasisms	1
 ꞩewî	1904-brigadere-spriditis	1
 ꞩewî	1911-skalbe-pazemigas-dveseles	2
+ꞩewî	1912-skalbe-sapni-un-teikas	1
 ꞩewî	1913-skalbe-ziemas-pasakas	1
 ꞩewî	1914-skalbe-kara-gleznas	3
 ꞩewî	1930-viksne-fasisms	1
@@ -33232,6 +33218,7 @@ zìs	1930-viksne-fasisms	1
 ꞩiltuma	1913-skalbe-ziemas-pasakas	1
 ꞩiltumâ	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 ꞩiltà	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
+ꞩiltàm	1912-skalbe-sapni-un-teikas	2
 ꞩiltàs	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 ꞩiltàs	1911-skalbe-sirds-un-saule	1
 ꞩiltàs	1914-skalbe-kara-gleznas	1
@@ -33534,7 +33521,7 @@ zìs	1930-viksne-fasisms	1
 ꞩkatas	1914-skalbe-kara-gleznas	2
 ꞩkatas	1930-viksne-fasisms	1
 ꞩkatatees	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	3
-ꞩkatees	1904-brigadere-spriditis	6
+ꞩkatees	1904-brigadere-spriditis	7
 ꞩkatees	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	4
 ꞩkatees	1912-skalbe-sapni-un-teikas	2
 ꞩkatees	1913-skalbe-ziemas-pasakas	1
@@ -33584,6 +33571,7 @@ zìs	1930-viksne-fasisms	1
 ꞩkatus	1914-skalbe-kara-gleznas	1
 ꞩkatuwes	1914-skalbe-kara-gleznas	2
 ꞩkatuwi	1918-skalbe-kurzeme	1
+ꞩkatàs	1904-brigadere-spriditis	2
 ꞩkauti	1912-skalbe-sapni-un-teikas	1
 ꞩkauti	1930-viksne-fasisms	2
 ꞩkała	1911-skalbe-latvju-dainu-izlase-iii	1
@@ -33643,6 +33631,7 @@ zìs	1930-viksne-fasisms	1
 ꞩkrandas	1904-brigadere-spriditis	1
 ꞩkrandas	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	2
 ꞩkrandas	1911-skalbe-pazemigas-dveseles	2
+ꞩkreedams	1904-brigadere-spriditis	1
 ꞩkreedams	1911-skalbe-pazemigas-dveseles	1
 ꞩkreemelis	1904-brigadere-spriditis	1
 ꞩkreen	1904-brigadere-spriditis	6
@@ -33651,6 +33640,7 @@ zìs	1930-viksne-fasisms	1
 ꞩkreen	1912-skalbe-sapni-un-teikas	1
 ꞩkreen	1913-skalbe-ziemas-pasakas	1
 ꞩkreen	1918-skalbe-kurzeme	1
+ꞩkreenat	1904-brigadere-spriditis	1
 ꞩkreeneet	1904-brigadere-spriditis	1
 ꞩkreenot	1913-skalbe-ziemas-pasakas	1
 ꞩkreet	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
@@ -33706,7 +33696,7 @@ zìs	1930-viksne-fasisms	1
 ꞩkuju	1904-brigadere-spriditis	1
 ꞩkuju	1911-skalbe-latvju-dainu-izlase-iii	2
 ꞩkuju	1911-skalbe-pazemigas-dveseles	2
-ꞩkumja	1912-skalbe-sapni-un-teikas	2
+ꞩkumja	1912-skalbe-sapni-un-teikas	1
 ꞩkumjam	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 ꞩkumjam	1912-skalbe-sapni-un-teikas	1
 ꞩkumjam	1913-skalbe-ziemas-pasakas	1
@@ -33718,9 +33708,10 @@ zìs	1930-viksne-fasisms	1
 ꞩkumji	1913-skalbe-ziemas-pasakas	2
 ꞩkumjos	1912-skalbe-sapni-un-teikas	1
 ꞩkumju	1911-skalbe-sirds-un-saule	2
-ꞩkumju	1912-skalbe-sapni-un-teikas	2
+ꞩkumju	1912-skalbe-sapni-un-teikas	3
 ꞩkumju	1913-skalbe-ziemas-pasakas	2
 ꞩkumjàs	1911-skalbe-sirds-un-saule	1
+ꞩkumjâ	1912-skalbe-sapni-un-teikas	1
 ꞩkumjâ	1914-skalbe-kara-gleznas	1
 ꞩkumjâs	1912-skalbe-sapni-un-teikas	1
 ꞩkumjâs	1913-skalbe-ziemas-pasakas	1
@@ -34006,7 +33997,7 @@ zìs	1930-viksne-fasisms	1
 ꞩmarſchigas	1904-brigadere-spriditis	1
 ꞩmarſchigeem	1913-skalbe-ziemas-pasakas	1
 ꞩmarſchigu	1913-skalbe-ziemas-pasakas	1
-ꞩmarſcho	1912-skalbe-sapni-un-teikas	1
+ꞩmarſcho	1912-skalbe-sapni-un-teikas	5
 ꞩmarſchoja	1913-skalbe-ziemas-pasakas	3
 ꞩmarſchojuꞩchas	1913-skalbe-ziemas-pasakas	1
 ꞩmarſchot	1912-skalbe-sapni-un-teikas	1
@@ -34020,7 +34011,6 @@ zìs	1930-viksne-fasisms	1
 ꞩmarꞩcham	1911-skalbe-pazemigas-dveseles	1
 ꞩmarꞩchas	1911-skalbe-pazemigas-dveseles	5
 ꞩmarꞩcho	1911-skalbe-pazemigas-dveseles	2
-ꞩmarꞩcho	1912-skalbe-sapni-un-teikas	4
 ꞩmarꞩchâ	1911-skalbe-pazemigas-dveseles	3
 ꞩmas	1914-skalbe-kara-gleznas	1
 ꞩmazeja	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
@@ -34118,6 +34108,7 @@ zìs	1930-viksne-fasisms	1
 ꞩnauſchu	1914-skalbe-kara-gleznas	1
 ꞩnauſt	1911-skalbe-sirds-un-saule	1
 ꞩnauſt	1914-skalbe-kara-gleznas	1
+ꞩneedſ	1904-brigadere-spriditis	1
 ꞩneedſ	1911-skalbe-pazemigas-dveseles	2
 ꞩneedſ	1911-skalbe-sirds-un-saule	2
 ꞩneedſ	1912-skalbe-sapni-un-teikas	8
@@ -34182,7 +34173,7 @@ zìs	1930-viksne-fasisms	1
 ꞩoleem	1914-skalbe-kara-gleznas	1
 ꞩoli	1904-brigadere-spriditis	1
 ꞩoli	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
-ꞩoli	1913-skalbe-ziemas-pasakas	2
+ꞩoli	1913-skalbe-ziemas-pasakas	1
 ꞩoli	1930-viksne-fasisms	6
 ꞩolidama	1914-skalbe-kara-gleznas	1
 ꞩolidamàs	1913-skalbe-ziemas-pasakas	1
@@ -34215,7 +34206,6 @@ zìs	1930-viksne-fasisms	1
 ꞩols	1914-skalbe-kara-gleznas	1
 ꞩolu	1913-skalbe-ziemas-pasakas	1
 ꞩolus	1904-brigadere-spriditis	2
-ꞩolus	1913-skalbe-ziemas-pasakas	1
 ꞩoma	1914-skalbe-kara-gleznas	2
 ꞩomas	1913-skalbe-ziemas-pasakas	1
 ꞩomas	1914-skalbe-kara-gleznas	1
@@ -34234,6 +34224,7 @@ zìs	1930-viksne-fasisms	1
 ꞩołi	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 ꞩołi	1911-skalbe-pazemigas-dveseles	2
 ꞩołi	1912-skalbe-sapni-un-teikas	3
+ꞩołi	1913-skalbe-ziemas-pasakas	1
 ꞩołi	1930-viksne-fasisms	1
 ꞩoło	1918-skalbe-kurzeme	1
 ꞩołodams	1913-skalbe-ziemas-pasakas	1
@@ -34245,6 +34236,7 @@ zìs	1930-viksne-fasisms	1
 ꞩołuattahłumâ	1914-skalbe-kara-gleznas	1
 ꞩołus	1904-brigadere-spriditis	1
 ꞩołus	1911-skalbe-pazemigas-dveseles	1
+ꞩołus	1913-skalbe-ziemas-pasakas	1
 ꞩoꞡa	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 ꞩpahrdas	1904-brigadere-spriditis	1
 ꞩpahrdas	1913-skalbe-ziemas-pasakas	1
@@ -34294,7 +34286,6 @@ zìs	1930-viksne-fasisms	1
 ꞩpalwu	1913-skalbe-ziemas-pasakas	1
 ꞩpaneeꞩchu-amerikaꞥu	1911-skalbe-pazemigas-dveseles	1
 ꞩparu	1914-skalbe-kara-gleznas	1
-ꞩpaꞩakâ	1912-skalbe-sapni-un-teikas	1
 ꞩpe	1930-viksne-fasisms	1
 ꞩpee	1911-skalbe-pazemigas-dveseles	1
 ꞩpeed	1912-skalbe-sapni-un-teikas	1
@@ -34350,6 +34341,7 @@ zìs	1930-viksne-fasisms	1
 ꞩpehj	1911-skalbe-pazemigas-dveseles	1
 ꞩpehj	1914-skalbe-kara-gleznas	1
 ꞩpehj	1930-viksne-fasisms	1
+ꞩpehja	1904-brigadere-spriditis	1
 ꞩpehjam	1911-skalbe-pazemigas-dveseles	1
 ꞩpehji	1911-skalbe-ka-es-braucu-ziemelmeitas-lukoties	1
 ꞩpehjiga	1930-viksne-fasisms	1
@@ -34564,9 +34556,10 @@ zìs	1930-viksne-fasisms	1
 ꞩprihdi	1904-brigadere-spriditis	2
 ꞩprihdit	1904-brigadere-spriditis	8
 ꞩprihditi	1904-brigadere-spriditis	30
-ꞩprihditim	1904-brigadere-spriditis	7
+ꞩprihditim	1904-brigadere-spriditis	6
 ꞩprihditis	1904-brigadere-spriditis	277
 ꞩprihdits	1904-brigadere-spriditis	2
+ꞩprihditìm	1904-brigadere-spriditis	1
 ꞩprihdiꞩcha	1904-brigadere-spriditis	5
 ꞩpro	1911-skalbe-pazemigas-dveseles	1
 ꞩproga	1913-skalbe-ziemas-pasakas	1
@@ -34581,7 +34574,7 @@ zìs	1930-viksne-fasisms	1
 ꞩprunguleem	1913-skalbe-ziemas-pasakas	1
 ꞩprunguliꞥa	1904-brigadere-spriditis	1
 ꞩprunguliꞥu	1904-brigadere-spriditis	6
-ꞩprunguliꞥꞩſch	1904-brigadere-spriditis	1
+ꞩprunguliꞥꞩch	1904-brigadere-spriditis	1
 ꞩprunguls	1904-brigadere-spriditis	3
 ꞩprungulu	1904-brigadere-spriditis	2
 ꞩpulgo	1911-skalbe-sirds-un-saule	1
@@ -34595,7 +34588,6 @@ zìs	1930-viksne-fasisms	1
 ꞩtahw	1914-skalbe-kara-gleznas	1
 ꞩtahweja	1914-skalbe-kara-gleznas	1
 ꞩtipree	1914-skalbe-kara-gleznas	1
-ꞩtumju	1912-skalbe-sapni-un-teikas	1
 ꞩu	1930-viksne-fasisms	2
 ꞩud	1914-skalbe-kara-gleznas	1
 ꞩudraba	1911-skalbe-latvju-dainu-izlase-iii	8
@@ -34697,8 +34689,8 @@ zìs	1930-viksne-fasisms	1
 ꞩuns	1918-skalbe-kurzeme	1
 ꞩuns	1930-viksne-fasisms	1
 ꞩuntners	1930-viksne-fasisms	1
-ꞩurbiâiu	1904-brigadere-spriditis	1
 ꞩurbiꞥai	1904-brigadere-spriditis	1
+ꞩurbiꞥu	1904-brigadere-spriditis	1
 ꞩutinatas	1911-skalbe-pazemigas-dveseles	1
 ꞩutâ	1913-skalbe-ziemas-pasakas	1
 ꞩuworowa	1911-skalbe-pazemigas-dveseles	1
@@ -34960,4 +34952,3 @@ zìs	1930-viksne-fasisms	1
 ꞩzepteris	1913-skalbe-ziemas-pasakas	1
 ꞩàm	1930-viksne-fasisms	1
 ꞩès	1914-skalbe-kara-gleznas	1
-ꞩꞣreedams	1904-brigadere-spriditis	1
