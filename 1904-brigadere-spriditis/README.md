@@ -38,7 +38,7 @@ some speeches was put right.
 
 ## PDFs and plain text
 
-**Revision rev01** (23 December 2026): 150 places corrected since the first release, each decided at
+**Revision rev01** (24 December 2026): 150 places corrected since the first release, each decided at
 the scan, among them five short lines that were missing (pp. 12, 21, 32, 51, 89). See
 [`CORRECTIONS.md`](CORRECTIONS.md).
 
@@ -54,8 +54,9 @@ roman type and in Fraktur, as PDF/A, and both as plain text. In the Fraktur PDFs
 letters are drawn over their base letter, so their text layer holds the base letter (`ſ` for
 `ꞩ`).
 
-The repository as it stood at the first release is archived on Zenodo, citable as
-[doi:10.5281/zenodo.24010956](https://doi.org/10.5281/zenodo.24010956).
+The repository as it stood at the release of rev01 is archived on Zenodo, citable as
+[doi:10.5281/zenodo.25613756](https://doi.org/10.5281/zenodo.25613756); the first release stays
+citable as [doi:10.5281/zenodo.24010956](https://doi.org/10.5281/zenodo.24010956).
 
 ## Notes on the print
 
