@@ -17,7 +17,7 @@ Poems by Kārlis Skalbe (1879–1945), "Dreams and legends".
 
 ## State
 
-**Revision rev02** (December 2026): 41 words corrected on 25 pages, each decided at the scan:
+**Revision rev02** (25 December 2026): 41 words corrected on 25 pages, each decided at the scan:
 19 accents (14 that the text had lost or had with the wrong sign, `naktî` twice, `gaiꞩmâ`,
 `iſmiꞩìs`; five that are not in the print, `ka` for `kà` three times), 17 strokes (`ꞩmarſcho` for
 `ꞩmarꞩcho` four times, `tahłàm` for `tahlàm` three times, `ꞩiltàm` twice) and five words with a letter
@@ -60,8 +60,9 @@ and both as plain text. In the Fraktur PDFs the stroked letters are drawn over t
 letter, so their text layer holds the base letter (`ſ` for `ꞩ`).
 
 The repository as it stood at each release is archived on Zenodo. Citable, newest first:
-rev01 as [doi:10.5281/zenodo.24758609](https://doi.org/10.5281/zenodo.24758609), the first
-release as [doi:10.5281/zenodo.23623980](https://doi.org/10.5281/zenodo.23623980).
+rev02 as [doi:10.5281/zenodo.25625352](https://doi.org/10.5281/zenodo.25625352), rev01 as
+[doi:10.5281/zenodo.24758609](https://doi.org/10.5281/zenodo.24758609), the first release as
+[doi:10.5281/zenodo.23623980](https://doi.org/10.5281/zenodo.23623980).
 
 ## Layout of the files
 
