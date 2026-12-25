@@ -4,6 +4,35 @@ Changes to the text after its first release, newest revision first. `page` is th
 `transcription/`, `line` the line in that file (blank lines counted). The earlier releases stay
 as they are; each revision is a release with a DOI of its own.
 
+## rev03 (2026-12-23)
+
+22 places on 18 pages.
+
+| page | line | before | after |
+|---|---|---|---|
+| p011 | 14 | `Uiſ` | `Aiſ` |
+| p013 | 2 | `kaiꞣitis` | `kaꞣitis` |
+| p013 | 28 | `atkopſees.` | `atkopꞩees.` |
+| p023 | 21 | `dſeeſꞩmu` | `dſeeꞩmu` |
+| p025 | 6 | `kahdus,` | `tahdus,` |
+| p026 | 27 | `wehꞩminas,` | `wehꞩmiꞥas,` |
+| p031 | 30 | `ꞡenerali` | `ꞡenerałi` |
+| p036 | 22 | `akꞩkauda` | `apꞩkauda` |
+| p039 | 5 | `Uꞩꞩiſas` | `Aꞩꞩiſas` |
+| p040 | 3 | `ꞩoli` | `ꞩołi` |
+| p044 | 12 | `Winꞥa` | `Wiꞥa` |
+| p049 | 27 | `kur,` | `tur,` |
+| p050 | 25 | `pelnôs` | `pilnôs` |
+| p056 | 12 | `Uiſꞩaules` | `Aiſꞩaules` |
+| p056 | 23 | `preetꞩch` | `preekꞩch` |
+| p064 | 9 | `Unꞩcha` | `Anꞩcha` |
+| p070 | 12 | `tahtu` | `tahłu` |
+| p104 | 1 | `atpakat` | `atpakał` |
+| p104 | 24 | `ꞩahkuſe` | `ꞩahkuꞩe` |
+| p105 | 19 | `nobiruſe` | `nobiruꞩe` |
+| p106 | 10 | `wehſꞩeem` | `wehꞩeem` |
+| p106 | 23 | `ꞩolus` | `ꞩołus` |
+
 ## rev02 (2026-12-22)
 
 6 places on 6 pages.
