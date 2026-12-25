@@ -3,12 +3,12 @@
 *Latviski:* šeit ir vecu latviešu grāmatu diplomātiskas transkripcijas. Teksts ir atveidots
 tieši tā, kā tas iespiests fraktūrā, vecajā rakstībā; tas nav pielāgots mūsdienu rakstībai.
 Katrs vārds ir salīdzināts ar skenējumu. Grāmatām „Latvju dainu izlase“, „Kā es braucu
-Ziemeļmeitas lūkoties“, „Pazemīgas dvēseles“, „Sirds un saule“, „Sapņi un teikas“, „Ziemas pasakas“, „Kara gleznas“, „Kurzeme“, „Lielais Kristaps“, „Sprīdītis“ un „Fašisms“ ir pārbaudītas arī pieturzīmes
+Ziemeļmeitas lūkoties“, „Pazemīgas dvēseles“, „Zemes dūmos“, „Sirds un saule“, „Sapņi un teikas“, „Ziemas pasakas“, „Kara gleznas“, „Kurzeme“, „Lielais Kristaps“, „Sprīdītis“ un „Fašisms“ ir pārbaudītas arī pieturzīmes
 un rindas; pārējām
 grāmatām tas vēl tiks darīts. Salikti izdevumi (PDF) ir sadaļā „Releases“.
 
 This repository holds transcriptions of Latvian books printed in Fraktur, in the orthographies
-before the reform of the 1920s: the Skalbe volumes of 1911–1918, Anna Brigadere's play
+before the reform of the 1920s: the Skalbe volumes of 1906–1918, Anna Brigadere's play
 *Sprīdītis* of 1904, a pamphlet of 1930 that still keeps the old spelling, and a book of 1850 in the older spelling before the 1870s. Each page was read anew with OCR from the scans and corrected by
 hand against them. The text is **diplomatic**: it keeps the page as printed — line breaks, long
 `ſ`, the stroked letters of the old orthography, accents — and is not normalised toward modern
@@ -24,6 +24,7 @@ Nouveau type with the same letters.
 | [`1911-skalbe-pazemigas-dveseles`](1911-skalbe-pazemigas-dveseles/) | Kārlis Skalbe, *Pazemīgas dvēseles*. Pēterburga: A. Gulbis, 1911. Four stories, prose. | complete: both proofreadings, the cover and the title page; corrected in rev01 ([`CORRECTIONS.md`](1911-skalbe-pazemigas-dveseles/CORRECTIONS.md)); PDFs in the release [`pazemigas-rev01`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/pazemigas-rev01) |
 | [`1850-hugenberger-leelajs-kristaps`](1850-hugenberger-leelajs-kristaps/) | Kārlis Hūgenbergers, *Leelajs Kristaps jeb Kristus-nessejs*. Jelgava: J. W. Steffenhagen un dehls, 1850. The legend of St Christopher, verse. Older orthography, see its README. | complete: both proofreadings, the cover and the title page; PDFs in the release [`kristaps-2-lesung`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/kristaps-2-lesung) |
 | [`1904-brigadere-spriditis`](1904-brigadere-spriditis/) | Anna Brigadere, *Sprīdītis*. Rīga: G. Schönfeldt, 1904. Fairy-tale play in seven tableaux. | complete: both proofreadings, the cover and the title page; corrected in rev01 ([`CORRECTIONS.md`](1904-brigadere-spriditis/CORRECTIONS.md)); PDFs in the release [`spriditis-rev01`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/spriditis-rev01) |
+| [`1906-skalbe-zemes-dumos`](1906-skalbe-zemes-dumos/) | Kārlis Skalbe, *Zemes dūmos* (*Semes duhmos*). Rīga: D. Zeltiņš, 1906. Poems. | both proofreadings, the cover and the title page complete; notes in English too; misprints kept as printed, see its README |
 | [`1911-skalbe-sirds-un-saule`](1911-skalbe-sirds-un-saule/) | Kārlis Skalbe, *Sirds un saule*. Rīga: A. Golts, 1911. Poems. | complete: both proofreadings, the cover and the title page; notes in English too; misprints kept as printed, see its README; corrected in rev01 ([`CORRECTIONS.md`](1911-skalbe-sirds-un-saule/CORRECTIONS.md)); PDFs in the release [`sirds-un-saule-rev01`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/sirds-un-saule-rev01) |
 | [`1912-skalbe-sapni-un-teikas`](1912-skalbe-sapni-un-teikas/) | Kārlis Skalbe, *Sapņi un teikas. Dzejoļi*. Pēterburga: A. Gulbis, [1912]. Poems. | complete: both proofreadings and the cover; corrected in rev01 and rev02 ([`CORRECTIONS.md`](1912-skalbe-sapni-un-teikas/CORRECTIONS.md)); PDFs in the release [`sapni-rev02`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/sapni-rev02) |
 | [`1930-viksne-fasisms`](1930-viksne-fasisms/) | Pauls Vīksne, *Fašisms un Latvijas armijas kareivju uzdevumi* (*Faꞩchiꞩms un Latwijas armijas kareiwju uſdewumi*). „Spartaks“, 1930. Pamphlet; a badly printed book, see its README. | complete: both proofreadings, the cover and the title page; PDFs in the release [`fasisms-2-lesung`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/fasisms-2-lesung) |
@@ -37,18 +38,18 @@ done.
 ## How the texts are made
 
 1. **Scans** from the Internet Archive (University of Toronto copies) and from the National
-   Library of Latvia (the 1850 book, *Sprīdītis*, *Ziemas pasakas*, *Kara gleznas*, *Kurzeme*, *Sirds un saule*, the pamphlet of 1930, and three pages of *Pazemīgas dvēseles*). `pages.tsv` in each book folder says which image
+   Library of Latvia (the 1850 book, *Sprīdītis*, *Ziemas pasakas*, *Kara gleznas*, *Kurzeme*, *Zemes dūmos*, *Sirds un saule*, the pamphlet of 1930, and three pages of *Pazemīgas dvēseles*). `pages.tsv` in each book folder says which image
    is which printed page, so every line can be checked against the print.
 2. **OCR** with Tesseract and the Fraktur model `frak2021`, with every dictionary switched off,
    so that nothing is "corrected" toward German or modern Latvian. The result is only a draft:
    the model does not know the stroked letters (`ꞩ ꞥ ł ꞧ ꞣ ꞡ`) and misreads most accents.
-   *Sprīdītis*, *Kurzeme* and *Sirds un saule* were read with models fine-tuned on the confirmed lines of the Skalbe
+   *Sprīdītis*, *Kurzeme*, *Zemes dūmos* and *Sirds un saule* were read with models fine-tuned on the confirmed lines of the Skalbe
    volumes, which know them; their reading is a draft all the same. *Kara gleznas* needed a model of its own for
    its type, trained on the first pages once they had been corrected.
 3. **First proofreading:** every word of a book is shown as a cut-out from the scan next to its
    transcription and confirmed or corrected by a person; each stroke and accent is decided at the
    image. Nothing in the text was corrected automatically. In *Kara gleznas* most words after p. 17 were
-   confirmed not one by one but with their line, in the second proofreading; so were, in *Kurzeme* and *Sirds un saule*,
+   confirmed not one by one but with their line, in the second proofreading; so were, in *Kurzeme*, *Zemes dūmos* and *Sirds un saule*,
    words the OCR had read with confidence and whose form is confirmed in another volume.
 4. **Second proofreading:** every printed line is shown as an image above its transcription and
    checked for what a word-by-word check does not see: punctuation, hyphens, line breaks,
