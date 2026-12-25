@@ -30,7 +30,7 @@ the image (29 November 2026).
 
 ## PDFs and plain text
 
-**Revision rev03** (December 2026): 22 words corrected on 18 pages, each decided at the scan: 15 with a wrong or an extra letter (a capital
+**Revision rev03** (25 December 2026): 22 words corrected on 18 pages, each decided at the scan: 15 with a wrong or an extra letter (a capital
 `U` for the printed `A` four times, as in `Aiſ`; `tur` for `kur`, `tahdus` for `kahdus`, `pilnôs` for `pelnôs`) and seven
 with a stroke lost (`ꞩołi`, `ꞩahkuꞩe`, `ꞡenerałi`).
 Found by reading the whole book with two more OCR models and looking at the scan where they differed from the text.
@@ -63,8 +63,9 @@ PDF/A, and both as plain text. In the Fraktur PDFs the stroked letters are drawn
 letter, so their text layer holds the base letter (`ſ` for `ꞩ`).
 
 The repository as it stood at each release is archived on Zenodo, citable as
-[doi:10.5281/zenodo.25539473](https://doi.org/10.5281/zenodo.25539473) (rev02); the earlier
-releases stay citable as [doi:10.5281/zenodo.25535215](https://doi.org/10.5281/zenodo.25535215) (rev01) and
+[doi:10.5281/zenodo.25628529](https://doi.org/10.5281/zenodo.25628529) (rev03); the earlier
+releases stay citable as [doi:10.5281/zenodo.25539473](https://doi.org/10.5281/zenodo.25539473) (rev02),
+[doi:10.5281/zenodo.25535215](https://doi.org/10.5281/zenodo.25535215) (rev01) and
 [doi:10.5281/zenodo.24650112](https://doi.org/10.5281/zenodo.24650112) (first release).
 
 ## Notes on the print
