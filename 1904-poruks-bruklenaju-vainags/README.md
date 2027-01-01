@@ -30,6 +30,12 @@ Before publication whole pages were compared with the scan once more (1 January 
 The cover (`transcription/cover.txt`), the title page (p. 1), the censor's note (p. 2) and the price on the back
 cover (p. 46) were read and checked at the image as well.
 
+Typeset versions (PDF/A and plain text) are attached to the release
+[`bruklenaju-vainags-2-lesung`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/bruklenaju-vainags-2-lesung)
+and on the Internet Archive: <https://archive.org/details/poruks-1904-bruklenaju-vainags-edition>.
+The repository as it stood at this release is archived on Zenodo, citable as
+[doi:10.5281/zenodo.25871000](https://doi.org/10.5281/zenodo.25871000).
+
 ## Notes on the print
 
 - **The print is kept as it stands**, its slips too: two full stops in `dahmam..` (p. 20) and `labaki..` (p. 34), `tatſchu`
