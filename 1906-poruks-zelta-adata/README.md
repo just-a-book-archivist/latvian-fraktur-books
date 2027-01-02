@@ -32,6 +32,12 @@ Before publication whole pages were compared with the scan once more (1 January 
 The cover (`transcription/cover.txt`), the title page (p. 1), the censor's note (p. 2) and the price on the back
 cover (p. 58) were read and checked at the image as well.
 
+Typeset versions (PDF/A and plain text) are attached to the release
+[`zelta-adata-2-lesung`](https://github.com/just-a-book-archivist/latvian-fraktur-books/releases/tag/zelta-adata-2-lesung)
+and on the Internet Archive: <https://archive.org/details/poruks-1906-zelta-adata-edition>.
+The repository as it stood at this release is archived on Zenodo, citable as
+[doi:10.5281/zenodo.25881978](https://doi.org/10.5281/zenodo.25881978).
+
 ## Notes on the print
 
 - **Misprints stay as printed** in `transcription/pNNN.txt`, each with a note in `transcription/anmerkungen.tsv`. Only the
